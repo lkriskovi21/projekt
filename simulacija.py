@@ -1,0 +1,341 @@
+"""
+Glavni modul za simulaciju višeagentnog tržišta.
+
+Simulacija omogućava:
+- Stvaranje dinamičnog tržišta s autonomnim agentima
+- Različite prodajne strategije prodavača
+- Kupce s vlastitim preferencijama
+- Analizu dugoročnog uspjeha strategija
+- Praćenje formiranja tržišnih obrazaca
+"""
+
+import numpy as np
+import pandas as pd
+from typing import List, Dict
+import json
+from datetime import datetime
+
+from trziste.trziste import Trziste
+from agenti.kupac import Kupac, Preferencije
+from agenti.prodavac import Prodavac
+from agenti.strategije import (
+    FiksnaCijenaStrategija,
+    KonkurentskaCijenaStrategija,
+    DinamickaStrategija,
+    PremiumStrategija,
+    AdaptivnaStrategija,
+    PsihološkaCijenaStrategija,
+    AgresivnaSnizenaStrategija
+)
+
+
+class Simulacija:
+    """
+    Glavni razred za višeagentnu simulaciju tržišta.
+    """
+    
+    def __init__(self, naziv: str = "Simulacija tržišta"):
+        self.naziv = naziv
+        self.trziste = Trziste(naziv)
+        self.prodavaci: List[Prodavac] = []
+        self.kupci: List[Kupac] = []
+        self.povijest_statistika = []
+        
+    def dodaj_prodavaca(self, prodavac: Prodavac):
+        """Dodaje prodavača u simulaciju"""
+        self.prodavaci.append(prodavac)
+        self.trziste.registriraj_prodavaca(prodavac)
+        
+    def dodaj_kupca(self, kupac: Kupac):
+        """Dodaje kupca u simulaciju"""
+        self.kupci.append(kupac)
+        self.trziste.registriraj_kupca(kupac)
+        
+    def stvori_prodavace(self, broj: int = 7, tip_proizvoda: str = "Opći proizvod"):
+        """
+        Stvara raznolike prodavače s različitim strategijama.
+        """
+        strategije = [
+            FiksnaCijenaStrategija(100.0),
+            KonkurentskaCijenaStrategija(0.05),
+            DinamickaStrategija(),
+            PremiumStrategija(1.25),
+            AdaptivnaStrategija(),
+            PsihološkaCijenaStrategija(),
+            AgresivnaSnizenaStrategija()
+        ]
+        
+        for i in range(min(broj, len(strategije))):
+            # Varijabilnost u troškovima i kvaliteti
+            troskovi = np.random.uniform(50, 80)
+            kvaliteta = np.random.uniform(0.5, 0.95)
+            kapacitet = np.random.uniform(80, 120)
+            
+            # Neki prodavači nude dodatne usluge
+            dodatne_usluge = {}
+            if np.random.random() > 0.5:
+                dodatne_usluge['garancija'] = True
+            if np.random.random() > 0.7:
+                dodatne_usluge['dostava'] = True
+            
+            prodavac = Prodavac(
+                strategija=strategije[i],
+                troskovi_proizvodnje=troskovi,
+                kapacitet_proizvodnje=kapacitet,
+                kvaliteta=kvaliteta,
+                tip_proizvoda=tip_proizvoda,
+                dodatne_usluge=dodatne_usluge,
+                ime=f"{strategije[i].naziv} Prodavač"
+            )
+            
+            self.dodaj_prodavaca(prodavac)
+    
+    def stvori_kupce(self, broj: int = 30, tip_proizvoda: str = "Opći proizvod"):
+        """
+        Stvara raznolike kupce s različitim preferencijama.
+        """
+        for i in range(broj):
+            budzet = np.random.uniform(1500, 3500)
+            
+            # Raznolike preferencije kupaca
+            preferencije = Preferencije(
+                max_cijena=np.random.uniform(80, 150),
+                preferirana_kvaliteta=np.random.uniform(0.4, 0.95),
+                osjetljivost_na_cijenu=np.random.uniform(0.3, 0.9),
+                preferira_dodatne_usluge={
+                    'garancija': np.random.uniform(0.1, 0.3),
+                    'dostava': np.random.uniform(0.1, 0.3)
+                },
+                tip_proizvoda=tip_proizvoda
+            )
+            
+            kupac = Kupac(budzet, preferencije, ime=f"Kupac_{i}")
+            self.dodaj_kupca(kupac)
+    
+    def izvrsi_korak(self):
+        """
+        Izvršava jedan korak simulacije:
+        1. Prodavači proizvode
+        2. Prodavači nude na tržištu
+        3. Kupci biraju i kupuju
+        4. Prodavači prilagođavaju strategije
+        5. Kupci dobivaju novi budžet (dio njih)
+        """
+        # 1. Proizvodnja
+        for prodavac in self.prodavaci:
+            prodavac.proizvedi()
+        
+        # 2. Ponude na tržištu
+        self.trziste.ocisti_ponude()
+        for prodavac in self.prodavaci:
+            prodavac.ponudi_na_trzistu(self.trziste)
+        
+        # 3. Kupci kupuju (slučajnim redoslijedom)
+        kupci_shuffled = self.kupci.copy()
+        np.random.shuffle(kupci_shuffled)
+        
+        prodaje_po_prodavacu = {p.id: 0 for p in self.prodavaci}
+        
+        for kupac in kupci_shuffled:
+            # Ne kupuju svi kupci svaki korak
+            if np.random.random() < 0.75:  # 75% šanse da će kupac biti aktivan
+                if kupac.kupi(self.trziste):
+                    # Obavijesti prodavača o prodaji
+                    zadnja_kupovina = kupac.povijest_kupovina[-1]
+                    prodavac_id = zadnja_kupovina.prodavac_id
+                    prodavac = next((p for p in self.prodavaci if p.id == prodavac_id), None)
+                    if prodavac:
+                        prodavac.obavijesti_o_prodaji(zadnja_kupovina)
+                        prodaje_po_prodavacu[prodavac_id] += 1
+        
+        # 4. Obavijesti o neuspješnim ponudama i prilagodi strategije
+        for prodavac in self.prodavaci:
+            if prodaje_po_prodavacu[prodavac.id] == 0:
+                prodavac.obavijesti_o_neuspjehu(self.trziste)
+            prodavac.prilagodi_strategiju(self.trziste)
+        
+        # 5. Neki kupci dobivaju dodatni budžet (simulacija prihoda)
+        for kupac in self.kupci:
+            if np.random.random() < 0.3:  # 30% šanse
+                kupac.ponovi_budzet(np.random.uniform(200, 500))
+        
+        # 6. Napreduj vrijeme
+        self.trziste.napreduj_vrijeme()
+        
+        # 7. Spremi statistiku
+        self._spremi_statistiku()
+    
+    def pokreni(self, broj_koraka: int = 200, verbose: bool = True):
+        """
+        Pokreće simulaciju za zadani broj koraka.
+        """
+        if verbose:
+            print(f"Pokretanje simulacije '{self.naziv}'...")
+            print(f"Broj prodavača: {len(self.prodavaci)}")
+            print(f"Broj kupaca: {len(self.kupci)}")
+            print(f"Broj koraka: {broj_koraka}\n")
+        
+        for korak in range(broj_koraka):
+            self.izvrsi_korak()
+            
+            if verbose and (korak + 1) % 50 == 0:
+                print(f"Korak {korak + 1}/{broj_koraka} završen")
+                self._ispisi_statistiku()
+        
+        if verbose:
+            print("\n" + "="*60)
+            print("SIMULACIJA ZAVRŠENA")
+            print("="*60)
+            self._ispisi_konacnu_statistiku()
+    
+    def _spremi_statistiku(self):
+        """Sprema statistiku trenutnog koraka"""
+        statistika = {
+            'vrijeme': self.trziste.vrijeme,
+            'trziste': self.trziste.dohvati_statistiku(),
+            'prodavaci': [p.dohvati_statistiku() for p in self.prodavaci],
+            'kupci_statistika': self._dohvati_statistiku_kupaca()
+        }
+        self.povijest_statistika.append(statistika)
+    
+    def _dohvati_statistiku_kupaca(self) -> Dict:
+        """Dohvaća agregatnu statistiku kupaca"""
+        return {
+            'ukupno_kupovina': sum(len(k.povijest_kupovina) for k in self.kupci),
+            'prosjecno_zadovoljstvo': np.mean([k.prosjecno_zadovoljstvo() for k in self.kupci]),
+            'ukupno_potroseno': sum(k.ukupno_potroseno() for k in self.kupci),
+            'prosjecan_budzet': np.mean([k.budzet for k in self.kupci])
+        }
+    
+    def _ispisi_statistiku(self):
+        """Ispisuje trenutnu statistiku"""
+        stats = self.trziste.dohvati_statistiku()
+        print(f"\nStatistika (vrijeme {stats['vrijeme']}):")
+        print(f"  Ukupno transakcija: {stats['broj_transakcija']}")
+        
+        for tip, info in stats['tipovi_proizvoda'].items():
+            print(f"  {tip}:")
+            print(f"    Prosječna cijena: {info['prosjecna_cijena']:.2f}")
+            print(f"    Trend: {info['trend']}")
+    
+    def _ispisi_konacnu_statistiku(self):
+        """Ispisuje konačnu statistiku simulacije"""
+        print("\nUSPJEH PRODAVAČA:")
+        print("-" * 60)
+        
+        # Sortiraj prodavače po dobiti
+        prodavaci_sortirano = sorted(self.prodavaci, key=lambda p: p.dobit(), reverse=True)
+        
+        for i, prodavac in enumerate(prodavaci_sortirano, 1):
+            stats = prodavac.dohvati_statistiku()
+            print(f"{i}. {stats['ime']} ({stats['strategija']})")
+            print(f"   Dobit: {stats['dobit']:.2f} | "
+                  f"Zarada: {stats['ukupna_zarada']:.2f} | "
+                  f"Prodaje: {stats['broj_prodaja']}")
+            print(f"   Stopa uspjeha: {stats['stopa_uspjeha']:.1f}% | "
+                  f"Prosječna cijena: {stats['prosjecna_cijena']:.2f} | "
+                  f"Marža: {stats['marza']:.1f}%")
+            print()
+        
+        print("\nSTATISTIKA KUPACA:")
+        print("-" * 60)
+        stats_kupci = self._dohvati_statistiku_kupaca()
+        print(f"Ukupno kupovina: {stats_kupci['ukupno_kupovina']}")
+        print(f"Prosječno zadovoljstvo: {stats_kupci['prosjecno_zadovoljstvo']:.2%}")
+        print(f"Ukupno potrošeno: {stats_kupci['ukupno_potroseno']:.2f}")
+        print(f"Prosječan preostali budžet: {stats_kupci['prosjecan_budzet']:.2f}")
+    
+    def spremi_rezultate(self, ime_datoteke: str = "rezultati_simulacije.json"):
+        """Sprema rezultate simulacije u JSON datoteku"""
+        rezultati = {
+            'naziv': self.naziv,
+            'vrijeme_izvrsavanja': datetime.now().isoformat(),
+            'broj_koraka': self.trziste.vrijeme,
+            'statistika_prodavaca': [p.dohvati_statistiku() for p in self.prodavaci],
+            'povijest_statistika': self.povijest_statistika[-100:]  # Zadnjih 100 koraka
+        }
+        
+        with open(ime_datoteke, 'w', encoding='utf-8') as f:
+            json.dump(rezultati, f, ensure_ascii=False, indent=2)
+        
+        print(f"\nRezultati spremljeni u: {ime_datoteke}")
+    
+    def dohvati_dataframe_prodavaca(self) -> pd.DataFrame:
+        """Vraća DataFrame sa statistikom prodavača kroz vrijeme"""
+        podaci = []
+        
+        for stat in self.povijest_statistika:
+            vrijeme = stat['vrijeme']
+            for prodavac_stat in stat['prodavaci']:
+                podaci.append({
+                    'vrijeme': vrijeme,
+                    'prodavac_id': prodavac_stat['id'],
+                    'prodavac_ime': prodavac_stat['ime'],
+                    'strategija': prodavac_stat['strategija'],
+                    'dobit': prodavac_stat['dobit'],
+                    'broj_prodaja': prodavac_stat['broj_prodaja'],
+                    'prosjecna_cijena': prodavac_stat['prosjecna_cijena'],
+                    'stopa_uspjeha': prodavac_stat['stopa_uspjeha']
+                })
+        
+        return pd.DataFrame(podaci)
+    
+    def dohvati_dataframe_trzista(self) -> pd.DataFrame:
+        """Vraća DataFrame sa statistikom tržišta kroz vrijeme"""
+        podaci = []
+        
+        for stat in self.povijest_statistika:
+            vrijeme = stat['vrijeme']
+            trziste_stat = stat['trziste']
+            
+            for tip, info in trziste_stat['tipovi_proizvoda'].items():
+                podaci.append({
+                    'vrijeme': vrijeme,
+                    'tip_proizvoda': tip,
+                    'prosjecna_cijena': info['prosjecna_cijena'],
+                    'min_cijena': info['min_cijena'],
+                    'max_cijena': info['max_cijena'],
+                    'volatilnost': info['volatilnost'],
+                    'trend': info['trend'],
+                    'broj_transakcija': info['broj_transakcija']
+                })
+        
+        return pd.DataFrame(podaci)
+
+
+def main():
+    """
+    Glavna funkcija za pokretanje simulacije.
+    """
+    # Postavi seed za ponovljivost
+    np.random.seed(42)
+    
+    # Stvori simulaciju
+    simulacija = Simulacija("Analiza prodajnih strategija")
+    
+    # Stvori agente
+    simulacija.stvori_prodavace(broj=7, tip_proizvoda="Proizvod")
+    simulacija.stvori_kupce(broj=30, tip_proizvoda="Proizvod")
+    
+    # Pokreni simulaciju
+    simulacija.pokreni(broj_koraka=200, verbose=True)
+    
+    # Spremi rezultate
+    simulacija.spremi_rezultate("rezultati_simulacije.json")
+    
+    # Spremi DataFrame-ove za analizu
+    df_prodavaci = simulacija.dohvati_dataframe_prodavaca()
+    df_prodavaci.to_csv("prodavaci_povijest.csv", index=False, encoding='utf-8')
+    
+    df_trziste = simulacija.dohvati_dataframe_trzista()
+    df_trziste.to_csv("trziste_povijest.csv", index=False, encoding='utf-8')
+    
+    print("\nPodaci spremljeni za analizu:")
+    print("  - rezultati_simulacije.json")
+    print("  - prodavaci_povijest.csv")
+    print("  - trziste_povijest.csv")
+
+
+if __name__ == "__main__":
+    main()
+
