@@ -1,34 +1,22 @@
-"""
-Modul za prodavače - autonomne agente s različitim prodajnim strategijama.
-"""
-
 import numpy as np
 from typing import Optional, Dict, List
 from agenti.strategije import Strategija
 
 
 class Prodavac:
-    """
-    Autonomni agent prodavača koji:
-    - Koristi određenu prodajnu strategiju
-    - Prilagođava ponašanje na temelju uspjeha
-    - Donosi odluke o cijenama i količinama
-    - Uči iz tržišnih uvjeta
-    """
-    
     _id_counter = 0
     
     def __init__(self, 
                  strategija: Strategija,
                  troskovi_proizvodnje: float,
                  kapacitet_proizvodnje: float,
-                 kvaliteta: float = 0.7,
+                 kvaliteta: float,
                  tip_proizvoda: str = "Opći proizvod",
                  dodatne_usluge: Optional[Dict[str, bool]] = None,
                  ime: Optional[str] = None):
         self.id = Prodavac._id_counter
         Prodavac._id_counter += 1
-        self.ime = ime or f"Prodavac_{self.id}"
+        self.ime = ime
         self.strategija = strategija
         self.troskovi_proizvodnje = troskovi_proizvodnje
         self.kapacitet_proizvodnje = kapacitet_proizvodnje
@@ -46,8 +34,6 @@ class Prodavac:
         self.trenutna_zaliha = kapacitet_proizvodnje
         
     def proizvedi(self):
-        """Proizvodi samo ako je zaliha niska"""
-        # Proizvedi samo ako je zaliha ispod 50% kapaciteta
         if self.trenutna_zaliha < self.kapacitet_proizvodnje * 0.5:
             proizvedeno = self.kapacitet_proizvodnje
             trosak = proizvedeno * self.troskovi_proizvodnje
@@ -55,18 +41,13 @@ class Prodavac:
             self.trenutna_zaliha += proizvedeno
         
     def ponudi_na_trzistu(self, trziste):
-        """
-        Stvara ponudu i stavlja je na tržište prema svojoj strategiji.
-        """
         if self.trenutna_zaliha <= 0:
             return None
         
-        # Odredi cijenu prema strategiji
         cijena = self.strategija.odredi_cijenu(trziste, self, self.tip_proizvoda)
         self.zadnja_ponudena_cijena = cijena
         self.povijest_cijena.append(cijena)
         
-        # Stvori ponudu
         from trziste.trziste import Ponuda
         ponuda = Ponuda(
             prodavac_id=self.id,
@@ -81,10 +62,6 @@ class Prodavac:
         return ponuda
     
     def obavijesti_o_prodaji(self, transakcija):
-        """
-        Poziva se kada se izvrši prodaja.
-        Ažurira stanje prodavača.
-        """
         zarada = transakcija.cijena * transakcija.kolicina
         self.ukupna_zarada += zarada
         self.broj_prodaja += 1
@@ -156,3 +133,120 @@ class Prodavac:
         self.povijest_cijena.clear()
         self.povijest_uspjeha.clear()
         self.trenutna_zaliha = self.kapacitet_proizvodnje
+
+
+# ========== SPADE INTEGRACIJA ==========
+
+from spade.agent import Agent
+from spade.behaviour import CyclicBehaviour
+from spade.message import Message
+import json
+
+
+class ProdavacAgent(Agent):
+    """SPADE agent wrapper oko standardnog prodavača"""
+    
+    def __init__(self, jid: str, password: str, prodavac: Prodavac):
+        super().__init__(jid, password)
+        self.prodavac = prodavac
+        
+    async def setup(self):
+        """Postavlja behaviour za ponudu"""
+        b = PonudaBehaviour()
+        self.add_behaviour(b)
+
+
+class PonudaBehaviour(CyclicBehaviour):
+    """Behaviour za stvaranje i slanje ponuda"""
+    
+    async def run(self):
+        """Čeka zahtjev za ponudu i odgovara"""
+        msg = await self.receive(timeout=10)
+        
+        if msg and msg.body == "OFFER_REQUEST":
+            prodavac = self.agent.prodavac
+            
+            # Proizvedi ako treba
+            prodavac.proizvedi()
+            
+            if prodavac.trenutna_zaliha > 0:
+                # Dohvati tržišne informacije
+                trziste_info_str = msg.get_metadata("trziste_info")
+                trziste_info = json.loads(trziste_info_str) if trziste_info_str else {}
+                
+                # Odredi cijenu prema strategiji (koristi standardnu metodu)
+                # Napravit ćemo mock tržište s potrebnim metodama
+                mock_trziste = MockTrziste(trziste_info)
+                cijena = prodavac.strategija.odredi_cijenu(mock_trziste, prodavac, prodavac.tip_proizvoda)
+                
+                prodavac.zadnja_ponudena_cijena = cijena
+                prodavac.povijest_cijena.append(cijena)
+                
+                # Pošalji ponudu tržištu
+                reply = Message(to=msg.sender)
+                reply.set_metadata("performative", "propose")
+                reply.body = json.dumps({
+                    "prodavac_id": prodavac.id,
+                    "cijena": cijena,
+                    "kolicina": prodavac.trenutna_zaliha,
+                    "kvaliteta": prodavac.kvaliteta,
+                    "tip_proizvoda": prodavac.tip_proizvoda,
+                    "dodatne_usluge": prodavac.dodatne_usluge
+                })
+                await self.send(reply)
+        
+        elif msg and msg.get_metadata("performative") == "inform":
+            # Obavijest o prodaji
+            data = json.loads(msg.body)
+            prodavac = self.agent.prodavac
+            
+            if data.get("tip") == "prodaja":
+                # Ažuriraj statistiku
+                zarada = data["cijena"] * data["kolicina"]
+                prodavac.ukupna_zarada += zarada
+                prodavac.broj_prodaja += 1
+                prodavac.trenutna_zaliha -= data["kolicina"]
+                prodavac.povijest_uspjeha.append(True)
+                
+                # Prilagodi strategiju
+                trziste_info = data.get("trziste_info", {})
+                mock_trziste = MockTrziste(trziste_info)
+                prodavac.strategija.prilagodi_strategiju(mock_trziste, prodavac, True)
+            
+            elif data.get("tip") == "neuspjeh":
+                # Neuspješna ponuda
+                prodavac.povijest_uspjeha.append(False)
+                trziste_info = data.get("trziste_info", {})
+                mock_trziste = MockTrziste(trziste_info)
+                prodavac.strategija.prilagodi_strategiju(mock_trziste, prodavac, False)
+
+
+class MockTrziste:
+    """Mock objekt koji omogućava strategijama pristup tržišnim podacima"""
+    
+    def __init__(self, trziste_info: dict):
+        self.info = trziste_info
+        self.cijene_po_tipu = trziste_info.get("cijene_po_tipu", {})
+    
+    def dohvati_prosjecnu_cijenu(self, tip_proizvoda: str, zadnjih_n: int = 10):
+        if tip_proizvoda in self.cijene_po_tipu:
+            return self.cijene_po_tipu[tip_proizvoda].get("prosjecna")
+        return None
+    
+    def dohvati_min_max_cijenu(self, tip_proizvoda: str, zadnjih_n: int = 10):
+        if tip_proizvoda in self.cijene_po_tipu:
+            return (
+                self.cijene_po_tipu[tip_proizvoda].get("min"),
+                self.cijene_po_tipu[tip_proizvoda].get("max")
+            )
+        return None, None
+    
+    def dohvati_volatilnost(self, tip_proizvoda: str, zadnjih_n: int = 10):
+        if tip_proizvoda in self.cijene_po_tipu:
+            return self.cijene_po_tipu[tip_proizvoda].get("volatilnost")
+        return None
+    
+    def dohvati_trend(self, tip_proizvoda: str, zadnjih_n: int = 10):
+        if tip_proizvoda in self.cijene_po_tipu:
+            return self.cijene_po_tipu[tip_proizvoda].get("trend")
+        return None

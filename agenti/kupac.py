@@ -41,6 +41,7 @@ class Kupac:
         self.preferencije = preferencije
         self.povijest_kupovina: List = []
         self.zadovoljstvo: List[float] = []  # Povijest zadovoljstva po transakciji
+        self._ukupno_potroseno = 0.0  # Prati stvarno potrošeni iznos
         
     def ocijeni_ponudu(self, ponuda) -> float:
         """
@@ -134,6 +135,7 @@ class Kupac:
         
         # Ažuriraj budžet
         self.budzet -= ukupna_cijena
+        self._ukupno_potroseno += ukupna_cijena
         
         # Zabilježi kupovinu
         self.povijest_kupovina.append(transakcija)
@@ -163,7 +165,7 @@ class Kupac:
     
     def ukupno_potroseno(self) -> float:
         """Vraća ukupno potrošeni iznos"""
-        return self.pocetni_budzet - self.budzet
+        return self._ukupno_potroseno
     
     def ponovi_budzet(self, dodatni_iznos: float):
         """Dodaje novac budžetu (simulacija mjesečnog prihoda)"""
@@ -184,3 +186,105 @@ class Kupac:
                 'preferirana_kvaliteta': self.preferencije.preferirana_kvaliteta
             }
         }
+
+
+# ========== SPADE INTEGRACIJA ==========
+
+from spade.agent import Agent
+from spade.behaviour import CyclicBehaviour
+from spade.message import Message
+import json
+
+
+class KupacAgent(Agent):
+    """SPADE agent wrapper oko standardnog kupca"""
+    
+    def __init__(self, jid: str, password: str, kupac: Kupac):
+        super().__init__(jid, password)
+        self.kupac = kupac
+        
+    async def setup(self):
+        """Postavlja behaviour za primanje ponuda"""
+        b = KupovnaBehaviour()
+        self.add_behaviour(b)
+
+
+class KupovnaBehaviour(CyclicBehaviour):
+    """Behaviour za kupovinu s tržišta"""
+    
+    async def run(self):
+        """Čeka ponude i odlučuje o kupovini"""
+        msg = await self.receive(timeout=10)
+        
+        if msg and msg.get_metadata("performative") == "cfp":
+            # Primljena ponuda
+            data = json.loads(msg.body)
+            ponude_data = data.get("ponude", [])
+            
+            # Konvertiraj u Ponuda objekte
+            from trziste.trziste import Ponuda
+            ponude = []
+            for p_data in ponude_data:
+                ponuda = Ponuda(
+                    prodavac_id=p_data["prodavac_id"],
+                    cijena=p_data["cijena"],
+                    kolicina=p_data["kolicina"],
+                    kvaliteta=p_data["kvaliteta"],
+                    tip_proizvoda=p_data["tip_proizvoda"],
+                    dodatne_usluge=p_data.get("dodatne_usluge", {})
+                )
+                ponude.append(ponuda)
+            
+            # Odaberi ponudu
+            odabrana = self.agent.kupac.odaberi_ponudu(ponude)
+            
+            if odabrana:
+                # Pošalji zahtjev za kupovinu tržištu
+                reply = Message(to=msg.sender)
+                reply.set_metadata("performative", "accept-proposal")
+                reply.body = json.dumps({
+                    "kupac_id": self.agent.kupac.id,
+                    "prodavac_id": odabrana.prodavac_id,
+                    "cijena": odabrana.cijena,
+                    "kolicina": 1.0,
+                    "tip_proizvoda": odabrana.tip_proizvoda
+                })
+                await self.send(reply)
+        
+        elif msg and msg.get_metadata("performative") == "inform":
+            # Potvrda transakcije
+            data = json.loads(msg.body)
+            if data.get("tip") == "transakcija":
+                # Ažuriraj budžet kupca i tracker potrošnje
+                ukupna_cijena = data["cijena"] * data["kolicina"]
+                self.agent.kupac.budzet -= ukupna_cijena
+                self.agent.kupac._ukupno_potroseno += ukupna_cijena
+                
+                # Dodaj u povijest
+                from trziste.trziste import Transakcija
+                transakcija = Transakcija(
+                    vrijeme=data["vrijeme"],
+                    prodavac_id=data["prodavac_id"],
+                    kupac_id=self.agent.kupac.id,
+                    cijena=data["cijena"],
+                    kolicina=data["kolicina"],
+                    tip_proizvoda=data["tip_proizvoda"]
+                )
+                self.agent.kupac.povijest_kupovina.append(transakcija)
+                
+                # Izračunaj zadovoljstvo
+                from trziste.trziste import Ponuda
+                ponuda = Ponuda(
+                    prodavac_id=data["prodavac_id"],
+                    cijena=data["cijena"],
+                    kolicina=data["kolicina"],
+                    kvaliteta=data["kvaliteta"],
+                    tip_proizvoda=data["tip_proizvoda"],
+                    dodatne_usluge=data.get("dodatne_usluge", {})
+                )
+                zadovoljstvo = self.agent.kupac._izracunaj_zadovoljstvo(ponuda)
+                self.agent.kupac.zadovoljstvo.append(zadovoljstvo)
+            
+            elif data.get("tip") == "budzet":
+                # Dodatni budžet
+                self.agent.kupac.ponovi_budzet(data["iznos"])

@@ -1,19 +1,9 @@
-"""
-Glavni modul za simulaciju višeagentnog tržišta.
-
-Simulacija omogućava:
-- Stvaranje dinamičnog tržišta s autonomnim agentima
-- Različite prodajne strategije prodavača
-- Kupce s vlastitim preferencijama
-- Analizu dugoročnog uspjeha strategija
-- Praćenje formiranja tržišnih obrazaca
-"""
-
 import numpy as np
 import pandas as pd
 from typing import List, Dict
 import json
 from datetime import datetime
+import asyncio
 
 from trziste.trziste import Trziste
 from agenti.kupac import Kupac, Preferencije
@@ -28,18 +18,29 @@ from agenti.strategije import (
     AgresivnaSnizenaStrategija
 )
 
+# SPADE wrapperi
+from trziste.trziste import TrzisteAgent
+from agenti.kupac import KupacAgent
+from agenti.prodavac import ProdavacAgent
+
 
 class Simulacija:
     """
-    Glavni razred za višeagentnu simulaciju tržišta.
+    Glavni razred za višeagentnu simulaciju tržišta s SPADE komunikacijom.
     """
     
-    def __init__(self, naziv: str = "Simulacija tržišta"):
+    def __init__(self, naziv: str = "Simulacija tržišta", spade_server: str = "localhost"):
         self.naziv = naziv
+        self.spade_server = spade_server
         self.trziste = Trziste(naziv)
         self.prodavaci: List[Prodavac] = []
         self.kupci: List[Kupac] = []
         self.povijest_statistika = []
+        
+        # SPADE agenti
+        self.trziste_agent = None
+        self.prodavaci_agents = []
+        self.kupci_agents = []
         
     def dodaj_prodavaca(self, prodavac: Prodavac):
         """Dodaje prodavača u simulaciju"""
@@ -111,6 +112,99 @@ class Simulacija:
             
             kupac = Kupac(budzet, preferencije, ime=f"Kupac_{i}")
             self.dodaj_kupca(kupac)
+    
+    async def _setup_spade_agents(self):
+        """Kreira i pokreće SPADE agente"""
+        print("Postavljanje SPADE agenata...")
+        
+        # Stvori tržište agent
+        trziste_jid = f"trziste@{self.spade_server}"
+        self.trziste_agent = TrzisteAgent(trziste_jid, "trziste123", self.trziste)
+        await self.trziste_agent.start(auto_register=True)
+        print(f"✓ Tržište agent pokrenut: {trziste_jid}")
+        
+        # Stvori prodavače agente
+        for i, prodavac in enumerate(self.prodavaci):
+            jid = f"prodavac{i}@{self.spade_server}"
+            agent = ProdavacAgent(jid, f"prod{i}123", prodavac)
+            await agent.start(auto_register=True)
+            self.prodavaci_agents.append(agent)
+            self.trziste_agent.registriraj_prodavaca(jid)
+        print(f"✓ {len(self.prodavaci)} prodavača pokrenuto")
+        
+        # Stvori kupce agente
+        for i, kupac in enumerate(self.kupci):
+            jid = f"kupac{i}@{self.spade_server}"
+            agent = KupacAgent(jid, f"kup{i}123", kupac)
+            await agent.start(auto_register=True)
+            self.kupci_agents.append(agent)
+            self.trziste_agent.registriraj_kupca(jid)
+        print(f"✓ {len(self.kupci)} kupaca pokrenuto")
+        print()
+    
+    async def _stop_spade_agents(self):
+        """Zaustavlja sve SPADE agente"""
+        print("\nZaustavljanje SPADE agenata...")
+        
+        for agent in self.kupci_agents:
+            await agent.stop()
+        
+        for agent in self.prodavaci_agents:
+            await agent.stop()
+        
+        if self.trziste_agent:
+            await self.trziste_agent.stop()
+        
+        print("✓ Svi agenti zaustavljeni")
+    
+    async def pokreni_async(self, broj_koraka: int = 200, verbose: bool = True):
+        """
+        Asinkrona verzija pokretanja simulacije s SPADE.
+        """
+        if verbose:
+            print(f"Pokretanje SPADE simulacije '{self.naziv}'...")
+            print(f"Broj prodavača: {len(self.prodavaci)}")
+            print(f"Broj kupaca: {len(self.kupci)}")
+            print(f"Broj koraka: {broj_koraka}")
+            print(f"SPADE server: {self.spade_server}\n")
+        
+        # Postavi i pokreni SPADE agente
+        await self._setup_spade_agents()
+        
+        # Izračunaj trajanje (1 sekunda po ciklusu)
+        trajanje = broj_koraka * 1
+        
+        if verbose:
+            print(f"Simulacija će trajati ~{trajanje} sekundi ({trajanje/60:.1f} minuta)")
+            print("Pritisni Ctrl+C za prijevremeni kraj\n")
+        
+        try:
+            # Čekaj dok se simulacija izvršava
+            start_time = datetime.now()
+            
+            while self.trziste.vrijeme < broj_koraka:
+                await asyncio.sleep(1)
+                
+                # Spremi statistiku
+                self._spremi_statistiku()
+                
+                if verbose and (self.trziste.vrijeme % 10 == 0):
+                    elapsed = (datetime.now() - start_time).seconds
+                    print(f"Korak {self.trziste.vrijeme}/{broj_koraka} | "
+                          f"Transakcija: {len(self.trziste.transakcije)} | "
+                          f"Vrijeme: {elapsed}s")
+        
+        except KeyboardInterrupt:
+            print("\n\nSimulacija prekinuta!")
+        
+        # Zaustavi agente
+        await self._stop_spade_agents()
+        
+        if verbose:
+            print("\n" + "="*60)
+            print("SIMULACIJA ZAVRŠENA")
+            print("="*60)
+            self._ispisi_konacnu_statistiku()
     
     def izvrsi_korak(self):
         """
@@ -305,37 +399,61 @@ class Simulacija:
 
 def main():
     """
-    Glavna funkcija za pokretanje simulacije.
+    Glavna funkcija za pokretanje SPADE simulacije.
     """
-    # Postavi seed za ponovljivost
-    np.random.seed(42)
+    async def run_simulation():
+        # Postavi seed za ponovljivost
+        np.random.seed(42)
+        
+        # Stvori simulaciju
+        simulacija = Simulacija("Analiza prodajnih strategija SPADE", spade_server="localhost")
+        
+        # Stvori agente
+        simulacija.stvori_prodavace(broj=7, tip_proizvoda="Proizvod")
+        simulacija.stvori_kupce(broj=15, tip_proizvoda="Proizvod")
+        
+        try:
+            # Pokreni SPADE simulaciju
+            await simulacija.pokreni_async(broj_koraka=50, verbose=True)
+            
+            # Spremi rezultate
+            simulacija.spremi_rezultate("rezultati_simulacije.json")
+            
+            # Spremi DataFrame-ove za analizu
+            df_prodavaci = simulacija.dohvati_dataframe_prodavaca()
+            df_prodavaci.to_csv("prodavaci_povijest.csv", index=False, encoding='utf-8')
+            
+            df_trziste = simulacija.dohvati_dataframe_trzista()
+            df_trziste.to_csv("trziste_povijest.csv", index=False, encoding='utf-8')
+            
+            print("\nPodaci spremljeni za analizu:")
+            print("  - rezultati_simulacije.json")
+            print("  - prodavaci_povijest.csv")
+            print("  - trziste_povijest.csv")
+        
+        except KeyboardInterrupt:
+            print("\n\nGašenje programa...")
+            # Zaustavi agente
+            await simulacija._stop_spade_agents()
+            print("Program zaustavljen.")
     
-    # Stvori simulaciju
-    simulacija = Simulacija("Analiza prodajnih strategija")
-    
-    # Stvori agente
-    simulacija.stvori_prodavace(broj=7, tip_proizvoda="Proizvod")
-    simulacija.stvori_kupce(broj=30, tip_proizvoda="Proizvod")
-    
-    # Pokreni simulaciju
-    simulacija.pokreni(broj_koraka=200, verbose=True)
-    
-    # Spremi rezultate
-    simulacija.spremi_rezultate("rezultati_simulacije.json")
-    
-    # Spremi DataFrame-ove za analizu
-    df_prodavaci = simulacija.dohvati_dataframe_prodavaca()
-    df_prodavaci.to_csv("prodavaci_povijest.csv", index=False, encoding='utf-8')
-    
-    df_trziste = simulacija.dohvati_dataframe_trzista()
-    df_trziste.to_csv("trziste_povijest.csv", index=False, encoding='utf-8')
-    
-    print("\nPodaci spremljeni za analizu:")
-    print("  - rezultati_simulacije.json")
-    print("  - prodavaci_povijest.csv")
-    print("  - trziste_povijest.csv")
+    # Pokreni async simulaciju
+    try:
+        asyncio.run(run_simulation())
+    except KeyboardInterrupt:
+        print("\nProgram prekinut.")
 
 
 if __name__ == "__main__":
-    main()
+    print("="*60)
+    print("SPADE SIMULACIJA TRŽIŠTA")
+    print("="*60)
+    print("\nPAŽNJA: Prije pokretanja, pokreni 'spade run' u drugom terminalu!\n")
+    
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("\n\nProgram zaustavljen korisničkom.")
+        import sys
+        sys.exit(0)
 
