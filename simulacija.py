@@ -177,9 +177,9 @@ class Simulacija:
             while self.trziste.vrijeme < broj_koraka:
                 await asyncio.sleep(1)
                 
-                # VAŽNO: Resetuj korak za sve prodavače
+                # VAŽNO: Resetiraj korak za sve prodavače
                 for prodavac in self.prodavaci:
-                    prodavac.resetuj_korak()
+                    prodavac.resetiraj_korak()
                 
                 # Spremi statistiku nakon svakog koraka
                 self._spremi_statistiku()
@@ -208,9 +208,9 @@ class Simulacija:
             self._ispisi_konacnu_statistiku()
     
     def izvrsi_korak(self):
-        # 0. NOVO: Resetuj flag za novi korak
+        # 0. Resetiraj flag za novi korak
         for prodavac in self.prodavaci:
-            prodavac.resetuj_korak()
+            prodavac.resetiraj_korak()
         
         # 1. Proizvodnja
         for prodavac in self.prodavaci:
@@ -225,8 +225,6 @@ class Simulacija:
         kupci_shuffled = self.kupci.copy()
         np.random.shuffle(kupci_shuffled)
         
-        prodaje_po_prodavacu = {p.id: 0 for p in self.prodavaci}
-        
         for kupac in kupci_shuffled:
             # Ne kupuju svi kupci svaki korak
             if np.random.random() < 0.75:  # 75% šanse da će kupac biti aktivan
@@ -237,13 +235,9 @@ class Simulacija:
                     prodavac = next((p for p in self.prodavaci if p.id == prodavac_id), None)
                     if prodavac:
                         prodavac.obavijesti_o_prodaji(zadnja_kupovina)
-                        prodaje_po_prodavacu[prodavac_id] += 1
         
-        # 4. Obavijesti o neuspješnim ponudama i prilagodi strategije
-        for prodavac in self.prodavaci:
-            if prodaje_po_prodavacu[prodavac.id] == 0:
-                prodavac.obavijesti_o_neuspjehu(self.trziste)
-            prodavac.prilagodi_strategiju(self.trziste)
+        # 4. OBRISANO: Pozivi obavijesti_o_neuspjehu() i prilagodi_strategiju()
+        #    Strategije se prilagođavaju automatski kroz svoj interni mehanizam
         
         # 5. Neki kupci dobivaju dodatni budžet (simulacija prihoda)
         for kupac in self.kupci:

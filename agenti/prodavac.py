@@ -72,26 +72,11 @@ class Prodavac:
         self.ukupna_zarada += zarada
         self.broj_prodaja += 1
         self.trenutna_zaliha -= transakcija.kolicina
-        
-    def obavijesti_o_neuspjehu(self, trziste):
-        """
-        IZMIJENJENO: Ne radi ništa, brojač ponuda se ažurira u ponudi_na_trzistu
-        """
-        pass
     
-    def resetuj_korak(self):
-        """Resetuje flag za novi korak - NE resetira broj_ponuda!"""
+    def resetiraj_korak(self):
+        """Resetira flag za novi korak - NE resetira broj_ponuda!"""
         self.ponuda_u_ovom_koraku = False
         # broj_ponuda je kumulativna statistika kroz cijelu simulaciju
-        
-    def prilagodi_strategiju(self, trziste):
-        """
-        Prilagođava strategiju na temelju nedavnog uspjeha.
-        """
-        # IZMIJENJENO: Uspjeh se mjeri po tome da li je bilo prodaje u koraku kad je ponudio
-        if self.ponuda_u_ovom_koraku:
-            zadnji_uspjeh = self.broj_prodaja > 0  # Da li je bilo ikakve prodaje
-            self.strategija.prilagodi_strategiju(trziste, self, zadnji_uspjeh)
     
     def dobit(self) -> float:
         """Izračunava trenutnu dobit"""
