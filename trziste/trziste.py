@@ -163,6 +163,7 @@ class Trziste:
 from spade.agent import Agent
 from spade.behaviour import CyclicBehaviour, PeriodicBehaviour
 from spade.message import Message
+from spade.template import Template
 import json
 import asyncio
 from datetime import timedelta
@@ -205,13 +206,17 @@ class TrzisteAgent(Agent):
         trading = TradingBehaviour(period=1.0, start_at=datetime.now() + timedelta(seconds=1))
         self.add_behaviour(trading)
         
-        # Primanje ponuda
+        # Template za primanje ponuda
+        template_propose = Template()
+        template_propose.set_metadata("performative", "propose")
         ponude = PonudePrimanjeBehaviour()
-        self.add_behaviour(ponude)
+        self.add_behaviour(ponude, template_propose)
         
-        # Obrada transakcija
+        # Template za primanje accept-proposal poruka
+        template_accept = Template()
+        template_accept.set_metadata("performative", "accept-proposal")
         transakcije = TransakcijeBehaviour()
-        self.add_behaviour(transakcije)
+        self.add_behaviour(transakcije, template_accept)
 
 
 class TradingBehaviour(PeriodicBehaviour):

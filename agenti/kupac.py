@@ -1,7 +1,3 @@
-"""
-Modul za kupce - autonomne agente koji biraju ponude prema cijeni i preferencijama.
-"""
-
 from __future__ import annotations
 import numpy as np
 from typing import List, Optional, Dict, TYPE_CHECKING
@@ -13,7 +9,6 @@ if TYPE_CHECKING:
 
 @dataclass
 class Preferencije:
-    """Preferencije kupca"""
     max_cijena: float  # Maksimalna cijena koju je spreman platiti
     preferirana_kvaliteta: float  # 0-1, koliko cijeni kvalitetu
     osjetljivost_na_cijenu: float  # 0-1, koliko je osjetljiv na cijenu
@@ -193,6 +188,7 @@ class Kupac:
 from spade.agent import Agent
 from spade.behaviour import CyclicBehaviour
 from spade.message import Message
+from spade.template import Template
 import json
 
 
@@ -205,8 +201,21 @@ class KupacAgent(Agent):
         
     async def setup(self):
         """Postavlja behaviour za primanje ponuda"""
-        b = KupovnaBehaviour()
-        self.add_behaviour(b)
+        print(f"KupacAgent {self.jid} setup započet")
+        
+        # Template za CFP (Call For Proposal) poruke
+        template_cfp = Template()
+        template_cfp.set_metadata("performative", "cfp")
+        b_kupovina = KupovnaBehaviour()
+        self.add_behaviour(b_kupovina, template_cfp)
+        
+        # Template za INFORM poruke
+        template_inform = Template()
+        template_inform.set_metadata("performative", "inform")
+        b_inform = InformBehaviour()
+        self.add_behaviour(b_inform, template_inform)
+        
+        print(f"✓ KupacAgent {self.jid} spreman")
 
 
 class KupovnaBehaviour(CyclicBehaviour):
@@ -216,7 +225,7 @@ class KupovnaBehaviour(CyclicBehaviour):
         """Čeka ponude i odlučuje o kupovini"""
         msg = await self.receive(timeout=10)
         
-        if msg and msg.get_metadata("performative") == "cfp":
+        if msg:
             # Primljena ponuda
             data = json.loads(msg.body)
             ponude_data = data.get("ponude", [])
@@ -240,7 +249,7 @@ class KupovnaBehaviour(CyclicBehaviour):
             
             if odabrana:
                 # Pošalji zahtjev za kupovinu tržištu
-                reply = Message(to=msg.sender)
+                reply = Message(to=str(msg.sender))
                 reply.set_metadata("performative", "accept-proposal")
                 reply.body = json.dumps({
                     "kupac_id": self.agent.kupac.id,
@@ -250,10 +259,19 @@ class KupovnaBehaviour(CyclicBehaviour):
                     "tip_proizvoda": odabrana.tip_proizvoda
                 })
                 await self.send(reply)
+                print(f"✓ [{self.agent.jid}] Kupujem od prodavača {odabrana.prodavac_id} za {odabrana.cijena:.2f}")
+
+
+class InformBehaviour(CyclicBehaviour):
+    """Behaviour za primanje obavijesti od tržišta"""
+    
+    async def run(self):
+        """Prima obavijesti o transakcijama i budžetu"""
+        msg = await self.receive(timeout=10)
         
-        elif msg and msg.get_metadata("performative") == "inform":
-            # Potvrda transakcije
+        if msg:
             data = json.loads(msg.body)
+            
             if data.get("tip") == "transakcija":
                 # Ažuriraj budžet kupca i tracker potrošnje
                 ukupna_cijena = data["cijena"] * data["kolicina"]
@@ -284,7 +302,9 @@ class KupovnaBehaviour(CyclicBehaviour):
                 )
                 zadovoljstvo = self.agent.kupac._izracunaj_zadovoljstvo(ponuda)
                 self.agent.kupac.zadovoljstvo.append(zadovoljstvo)
+                print(f"✓ [{self.agent.jid}] Transakcija uspješna! Zadovoljstvo: {zadovoljstvo:.2f}")
             
             elif data.get("tip") == "budzet":
                 # Dodatni budžet
                 self.agent.kupac.ponovi_budzet(data["iznos"])
+                print(f"✓ [{self.agent.jid}] Primio dodatni budžet: {data['iznos']:.2f}")

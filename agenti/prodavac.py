@@ -28,10 +28,11 @@ class Prodavac:
         self.ukupna_zarada = 0.0
         self.ukupni_troskovi = 0.0
         self.broj_prodaja = 0
+        self.broj_ponuda = 0  # NOVO: Ukupan broj pokušaja prodaje
         self.povijest_cijena: List[float] = []
-        self.povijest_uspjeha: List[bool] = []
         self.zadnja_ponudena_cijena: Optional[float] = None
         self.trenutna_zaliha = kapacitet_proizvodnje
+        self.ponuda_u_ovom_koraku = False  # NOVO: Da li je ponudio u ovom koraku
         
     def proizvedi(self):
         if self.trenutna_zaliha < self.kapacitet_proizvodnje * 0.5:
@@ -42,11 +43,16 @@ class Prodavac:
         
     def ponudi_na_trzistu(self, trziste):
         if self.trenutna_zaliha <= 0:
+            self.ponuda_u_ovom_koraku = False
             return None
         
         cijena = self.strategija.odredi_cijenu(trziste, self, self.tip_proizvoda)
         self.zadnja_ponudena_cijena = cijena
         self.povijest_cijena.append(cijena)
+        
+        # IZMIJENJENO: Bilježi da je napravio ponudu
+        self.ponuda_u_ovom_koraku = True
+        self.broj_ponuda += 1
         
         from trziste.trziste import Ponuda
         ponuda = Ponuda(
@@ -67,21 +73,24 @@ class Prodavac:
         self.broj_prodaja += 1
         self.trenutna_zaliha -= transakcija.kolicina
         
-        # Zabilježi uspjeh
-        self.povijest_uspjeha.append(True)
-        
     def obavijesti_o_neuspjehu(self, trziste):
         """
-        Poziva se ako ponuda nije prodana.
+        IZMIJENJENO: Ne radi ništa, brojač ponuda se ažurira u ponudi_na_trzistu
         """
-        self.povijest_uspjeha.append(False)
+        pass
+    
+    def resetuj_korak(self):
+        """Resetuje flag za novi korak - NE resetira broj_ponuda!"""
+        self.ponuda_u_ovom_koraku = False
+        # broj_ponuda je kumulativna statistika kroz cijelu simulaciju
         
     def prilagodi_strategiju(self, trziste):
         """
         Prilagođava strategiju na temelju nedavnog uspjeha.
         """
-        if len(self.povijest_uspjeha) > 0:
-            zadnji_uspjeh = self.povijest_uspjeha[-1]
+        # IZMIJENJENO: Uspjeh se mjeri po tome da li je bilo prodaje u koraku kad je ponudio
+        if self.ponuda_u_ovom_koraku:
+            zadnji_uspjeh = self.broj_prodaja > 0  # Da li je bilo ikakve prodaje
             self.strategija.prilagodi_strategiju(trziste, self, zadnji_uspjeh)
     
     def dobit(self) -> float:
@@ -96,10 +105,10 @@ class Prodavac:
         return ((prosjecna_cijena - self.troskovi_proizvodnje) / prosjecna_cijena) * 100
     
     def stopa_uspjeha(self) -> float:
-        """Vraća postotak uspješnih ponuda"""
-        if not self.povijest_uspjeha:
+        """IZMIJENJENO: Vraća postotak uspješnih ponuda (prodaja / ukupno ponuda)"""
+        if self.broj_ponuda == 0:
             return 0.0
-        return sum(self.povijest_uspjeha) / len(self.povijest_uspjeha) * 100
+        return (self.broj_prodaja / self.broj_ponuda) * 100
     
     def prosjecna_cijena(self) -> float:
         """Vraća prosječnu cijenu"""
@@ -117,6 +126,7 @@ class Prodavac:
             'ukupni_troskovi': self.ukupni_troskovi,
             'dobit': self.dobit(),
             'broj_prodaja': self.broj_prodaja,
+            'broj_ponuda': self.broj_ponuda,  # NOVO
             'stopa_uspjeha': self.stopa_uspjeha(),
             'prosjecna_cijena': self.prosjecna_cijena(),
             'marza': self.marza(),
@@ -130,9 +140,10 @@ class Prodavac:
         self.ukupna_zarada = 0.0
         self.ukupni_troskovi = 0.0
         self.broj_prodaja = 0
+        self.broj_ponuda = 0  # NOVO
         self.povijest_cijena.clear()
-        self.povijest_uspjeha.clear()
         self.trenutna_zaliha = self.kapacitet_proizvodnje
+        self.ponuda_u_ovom_koraku = False  # NOVO
 
 
 # ========== SPADE INTEGRACIJA ==========
@@ -140,6 +151,7 @@ class Prodavac:
 from spade.agent import Agent
 from spade.behaviour import CyclicBehaviour
 from spade.message import Message
+from spade.template import Template
 import json
 
 
@@ -152,8 +164,21 @@ class ProdavacAgent(Agent):
         
     async def setup(self):
         """Postavlja behaviour za ponudu"""
-        b = PonudaBehaviour()
-        self.add_behaviour(b)
+        print(f"ProdavacAgent {self.jid} setup započet")
+        
+        # Template za OFFER_REQUEST poruke
+        template_offer = Template()
+        template_offer.body = "OFFER_REQUEST"
+        b_offer = PonudaBehaviour()
+        self.add_behaviour(b_offer, template_offer)
+        
+        # Template za INFORM poruke (prodaja/neuspjeh)
+        template_inform = Template()
+        template_inform.set_metadata("performative", "inform")
+        b_inform = InformBehaviour()
+        self.add_behaviour(b_inform, template_inform)
+        
+        print(f"✓ ProdavacAgent {self.jid} spreman")
 
 
 class PonudaBehaviour(CyclicBehaviour):
@@ -163,7 +188,7 @@ class PonudaBehaviour(CyclicBehaviour):
         """Čeka zahtjev za ponudu i odgovara"""
         msg = await self.receive(timeout=10)
         
-        if msg and msg.body == "OFFER_REQUEST":
+        if msg:
             prodavac = self.agent.prodavac
             
             # Proizvedi ako treba
@@ -174,16 +199,17 @@ class PonudaBehaviour(CyclicBehaviour):
                 trziste_info_str = msg.get_metadata("trziste_info")
                 trziste_info = json.loads(trziste_info_str) if trziste_info_str else {}
                 
-                # Odredi cijenu prema strategiji (koristi standardnu metodu)
-                # Napravit ćemo mock tržište s potrebnim metodama
+                # Odredi cijenu prema strategiji
                 mock_trziste = MockTrziste(trziste_info)
                 cijena = prodavac.strategija.odredi_cijenu(mock_trziste, prodavac, prodavac.tip_proizvoda)
                 
                 prodavac.zadnja_ponudena_cijena = cijena
                 prodavac.povijest_cijena.append(cijena)
+                prodavac.ponuda_u_ovom_koraku = True
+                prodavac.broj_ponuda += 1
                 
                 # Pošalji ponudu tržištu
-                reply = Message(to=msg.sender)
+                reply = Message(to=str(msg.sender))
                 reply.set_metadata("performative", "propose")
                 reply.body = json.dumps({
                     "prodavac_id": prodavac.id,
@@ -194,9 +220,16 @@ class PonudaBehaviour(CyclicBehaviour):
                     "dodatne_usluge": prodavac.dodatne_usluge
                 })
                 await self.send(reply)
+
+
+class InformBehaviour(CyclicBehaviour):
+    """Behaviour za primanje obavijesti o prodaji/neuspjehu"""
+    
+    async def run(self):
+        """Prima obavijesti od tržišta"""
+        msg = await self.receive(timeout=10)
         
-        elif msg and msg.get_metadata("performative") == "inform":
-            # Obavijest o prodaji
+        if msg:
             data = json.loads(msg.body)
             prodavac = self.agent.prodavac
             
@@ -206,19 +239,14 @@ class PonudaBehaviour(CyclicBehaviour):
                 prodavac.ukupna_zarada += zarada
                 prodavac.broj_prodaja += 1
                 prodavac.trenutna_zaliha -= data["kolicina"]
-                prodavac.povijest_uspjeha.append(True)
-                
+                print(f"✓ [{self.agent.jid}] PRODAJA! Zarada: {zarada:.2f}")
+            
+            elif data.get("tip") == "neuspjeh":
                 # Prilagodi strategiju
                 trziste_info = data.get("trziste_info", {})
                 mock_trziste = MockTrziste(trziste_info)
-                prodavac.strategija.prilagodi_strategiju(mock_trziste, prodavac, True)
-            
-            elif data.get("tip") == "neuspjeh":
-                # Neuspješna ponuda
-                prodavac.povijest_uspjeha.append(False)
-                trziste_info = data.get("trziste_info", {})
-                mock_trziste = MockTrziste(trziste_info)
                 prodavac.strategija.prilagodi_strategiju(mock_trziste, prodavac, False)
+                print(f"[{self.agent.jid}] Neuspješna ponuda, prilagođavam strategiju")
 
 
 class MockTrziste:

@@ -25,9 +25,6 @@ from agenti.prodavac import ProdavacAgent
 
 
 class Simulacija:
-    """
-    Glavni razred za višeagentnu simulaciju tržišta s SPADE komunikacijom.
-    """
     
     def __init__(self, naziv: str = "Simulacija tržišta", spade_server: str = "localhost"):
         self.naziv = naziv
@@ -53,9 +50,6 @@ class Simulacija:
         self.trziste.registriraj_kupca(kupac)
         
     def stvori_prodavace(self, broj: int = 7, tip_proizvoda: str = "Opći proizvod"):
-        """
-        Stvara raznolike prodavače s različitim strategijama.
-        """
         strategije = [
             FiksnaCijenaStrategija(100.0),
             KonkurentskaCijenaStrategija(0.05),
@@ -71,6 +65,11 @@ class Simulacija:
             troskovi = np.random.uniform(50, 80)
             kvaliteta = np.random.uniform(0.5, 0.95)
             kapacitet = np.random.uniform(80, 120)
+            
+            # SPECIJALNO: Agresivna snižena strategija ima niže troškove i nižu kvalitetu
+            if strategije[i].naziv == "Agresivna sniženа":
+                troskovi = np.random.uniform(35, 50)  # Mnogo niži troškovi
+                kvaliteta = np.random.uniform(0.3, 0.55)  # Niža kvaliteta
             
             # Neki prodavači nude dodatne usluge
             dodatne_usluge = {}
@@ -92,9 +91,6 @@ class Simulacija:
             self.dodaj_prodavaca(prodavac)
     
     def stvori_kupce(self, broj: int = 30, tip_proizvoda: str = "Opći proizvod"):
-        """
-        Stvara raznolike kupce s različitim preferencijama.
-        """
         for i in range(broj):
             budzet = np.random.uniform(1500, 3500)
             
@@ -114,7 +110,6 @@ class Simulacija:
             self.dodaj_kupca(kupac)
     
     async def _setup_spade_agents(self):
-        """Kreira i pokreće SPADE agente"""
         print("Postavljanje SPADE agenata...")
         
         # Stvori tržište agent
@@ -158,9 +153,6 @@ class Simulacija:
         print("✓ Svi agenti zaustavljeni")
     
     async def pokreni_async(self, broj_koraka: int = 200, verbose: bool = True):
-        """
-        Asinkrona verzija pokretanja simulacije s SPADE.
-        """
         if verbose:
             print(f"Pokretanje SPADE simulacije '{self.naziv}'...")
             print(f"Broj prodavača: {len(self.prodavaci)}")
@@ -185,7 +177,11 @@ class Simulacija:
             while self.trziste.vrijeme < broj_koraka:
                 await asyncio.sleep(1)
                 
-                # Spremi statistiku
+                # VAŽNO: Resetuj korak za sve prodavače
+                for prodavac in self.prodavaci:
+                    prodavac.resetuj_korak()
+                
+                # Spremi statistiku nakon svakog koraka
                 self._spremi_statistiku()
                 
                 if verbose and (self.trziste.vrijeme % 10 == 0):
@@ -193,6 +189,11 @@ class Simulacija:
                     print(f"Korak {self.trziste.vrijeme}/{broj_koraka} | "
                           f"Transakcija: {len(self.trziste.transakcije)} | "
                           f"Vrijeme: {elapsed}s")
+                    # DEBUG: Provjeri broj ponuda
+                    for p in self.prodavaci:
+                        stats = p.dohvati_statistiku()
+                        if verbose and self.trziste.vrijeme == 10:
+                            print(f"  DEBUG {stats['strategija']}: ponuda={stats['broj_ponuda']}, prodaja={stats['broj_prodaja']}")
         
         except KeyboardInterrupt:
             print("\n\nSimulacija prekinuta!")
@@ -207,14 +208,10 @@ class Simulacija:
             self._ispisi_konacnu_statistiku()
     
     def izvrsi_korak(self):
-        """
-        Izvršava jedan korak simulacije:
-        1. Prodavači proizvode
-        2. Prodavači nude na tržištu
-        3. Kupci biraju i kupuju
-        4. Prodavači prilagođavaju strategije
-        5. Kupci dobivaju novi budžet (dio njih)
-        """
+        # 0. NOVO: Resetuj flag za novi korak
+        for prodavac in self.prodavaci:
+            prodavac.resetuj_korak()
+        
         # 1. Proizvodnja
         for prodavac in self.prodavaci:
             prodavac.proizvedi()
@@ -260,9 +257,7 @@ class Simulacija:
         self._spremi_statistiku()
     
     def pokreni(self, broj_koraka: int = 200, verbose: bool = True):
-        """
-        Pokreće simulaciju za zadani broj koraka.
-        """
+
         if verbose:
             print(f"Pokretanje simulacije '{self.naziv}'...")
             print(f"Broj prodavača: {len(self.prodavaci)}")
@@ -325,7 +320,8 @@ class Simulacija:
             print(f"{i}. {stats['ime']} ({stats['strategija']})")
             print(f"   Dobit: {stats['dobit']:.2f} | "
                   f"Zarada: {stats['ukupna_zarada']:.2f} | "
-                  f"Prodaje: {stats['broj_prodaja']}")
+                  f"Prodaje: {stats['broj_prodaja']} | "
+                  f"Ponude: {stats['broj_ponuda']}")  # DODANO
             print(f"   Stopa uspjeha: {stats['stopa_uspjeha']:.1f}% | "
                   f"Prosječna cijena: {stats['prosjecna_cijena']:.2f} | "
                   f"Marža: {stats['marza']:.1f}%")
@@ -368,6 +364,7 @@ class Simulacija:
                     'strategija': prodavac_stat['strategija'],
                     'dobit': prodavac_stat['dobit'],
                     'broj_prodaja': prodavac_stat['broj_prodaja'],
+                    'broj_ponuda': prodavac_stat['broj_ponuda'],  # DODANO
                     'prosjecna_cijena': prodavac_stat['prosjecna_cijena'],
                     'stopa_uspjeha': prodavac_stat['stopa_uspjeha']
                 })
@@ -398,9 +395,7 @@ class Simulacija:
 
 
 def main():
-    """
-    Glavna funkcija za pokretanje SPADE simulacije.
-    """
+
     async def run_simulation():
         # Postavi seed za ponovljivost
         np.random.seed(42)
@@ -413,7 +408,7 @@ def main():
         simulacija.stvori_kupce(broj=15, tip_proizvoda="Proizvod")
         
         try:
-            # Pokreni SPADE simulaciju
+            # Pokreni SPADE simulaciju - PROMIJENJEN broj koraka na 50
             await simulacija.pokreni_async(broj_koraka=50, verbose=True)
             
             # Spremi rezultate
@@ -422,18 +417,21 @@ def main():
             # Spremi DataFrame-ove za analizu
             df_prodavaci = simulacija.dohvati_dataframe_prodavaca()
             df_prodavaci.to_csv("prodavaci_povijest.csv", index=False, encoding='utf-8')
+            print(f"✓ Spremljeno {len(df_prodavaci)} redaka u prodavaci_povijest.csv")
             
             df_trziste = simulacija.dohvati_dataframe_trzista()
             df_trziste.to_csv("trziste_povijest.csv", index=False, encoding='utf-8')
             
-            print("\nPodaci spremljeni za analizu:")
-            print("  - rezultati_simulacije.json")
-            print("  - prodavaci_povijest.csv")
-            print("  - trziste_povijest.csv")
+            print("\n" + "="*60)
+            print("PODACI SPREMLJENI ZA ANALIZU:")
+            print("="*60)
+            print("  ✓ rezultati_simulacije.json")
+            print("  ✓ prodavaci_povijest.csv")
+            print("  ✓ trziste_povijest.csv")
+            print("\nPokreni analizu u Jupyter notebooku: analiza.ipynb")
         
         except KeyboardInterrupt:
             print("\n\nGašenje programa...")
-            # Zaustavi agente
             await simulacija._stop_spade_agents()
             print("Program zaustavljen.")
     

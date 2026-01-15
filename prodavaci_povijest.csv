@@ -1,575 +1,603 @@
-vrijeme,prodavac_id,prodavac_ime,strategija,dobit,broj_prodaja,prosjecna_cijena,stopa_uspjeha
-9,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-9,1,Konkurentska cijena Prodavač,Konkurentska cijena,266.88166606666664,3,94.19407760208333,100.0
-9,2,Dinamička Prodavač,Dinamička,190.61033335333332,2,97.56735236119047,100.0
-9,3,Premium Prodavač,Premium,0.0,0,120.90048402777776,0.0
-9,4,Adaptivna Prodavač,Adaptivna,0.0,0,94.90160512779357,0.0
-9,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,95.32333333333332,0.0
-9,6,Agresivna sniženа Prodavač,Agresivna sniženа,405.2237559237544,5,83.3706259872924,100.0
-9,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-9,1,Konkurentska cijena Prodavač,Konkurentska cijena,266.88166606666664,3,94.19407760208333,100.0
-9,2,Dinamička Prodavač,Dinamička,190.61033335333332,2,97.56735236119047,100.0
-9,3,Premium Prodavač,Premium,0.0,0,120.90048402777776,0.0
-9,4,Adaptivna Prodavač,Adaptivna,0.0,0,94.90160512779357,0.0
-9,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,95.32333333333332,0.0
-9,6,Agresivna sniženа Prodavač,Agresivna sniženа,405.2237559237544,5,83.3706259872924,100.0
-10,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-10,1,Konkurentska cijena Prodavač,Konkurentska cijena,349.16616567560925,4,92.87079115840102,100.0
-10,2,Dinamička Prodavač,Dinamička,190.61033335333332,2,96.421481376298,100.0
-10,3,Premium Prodavač,Premium,0.0,0,119.7628725068026,0.0
-10,4,Adaptivna Prodavač,Adaptivna,0.0,0,92.41904493779911,0.0
-10,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,94.27571428571427,0.0
-10,6,Agresivna sniženа Prodavač,Agresivna sniženа,475.4968918475089,6,81.49955597821555,100.0
-10,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-10,1,Konkurentska cijena Prodavač,Konkurentska cijena,349.16616567560925,4,92.87079115840102,100.0
-10,2,Dinamička Prodavač,Dinamička,190.61033335333332,2,96.421481376298,100.0
-10,3,Premium Prodavač,Premium,0.0,0,119.7628725068026,0.0
-10,4,Adaptivna Prodavač,Adaptivna,0.0,0,92.41904493779911,0.0
-10,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,94.27571428571427,0.0
-10,6,Agresivna sniženа Prodavač,Agresivna sniženа,475.4968918475089,6,81.49955597821555,100.0
-11,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-11,1,Konkurentska cijena Prodavač,Konkurentska cijena,428.9594180554473,5,91.56303728054472,100.0
-11,2,Dinamička Prodavač,Dinamička,277.27632762496444,3,95.33753836466835,100.0
-11,3,Premium Prodavač,Premium,0.0,0,118.63434399564352,0.0
-11,4,Adaptivna Prodavač,Adaptivna,0.0,0,90.62630205065852,0.0
-11,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,93.24,0.0
-11,6,Agresivna sniženа Prodavač,Agresivna sniženа,545.7700277712634,7,80.09625347140792,100.0
-11,0,Fiksna cijena Prodavač,Fiksna cijena,300.0,3,100.0,100.0
-11,1,Konkurentska cijena Prodavač,Konkurentska cijena,428.9594180554473,5,91.56303728054472,100.0
-11,2,Dinamička Prodavač,Dinamička,277.27632762496444,3,95.33753836466835,100.0
-11,3,Premium Prodavač,Premium,0.0,0,118.63434399564352,0.0
-11,4,Adaptivna Prodavač,Adaptivna,0.0,0,90.62630205065852,0.0
-11,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,93.24,0.0
-11,6,Agresivna sniženа Prodavač,Agresivna sniženа,545.7700277712634,7,80.09625347140792,100.0
-12,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-12,1,Konkurentska cijena Prodavač,Konkurentska cijena,506.5597067280311,6,90.29369649800282,100.0
-12,2,Dinamička Prodavač,Dinamička,364.20137738560055,4,94.49628950426514,100.0
-12,3,Premium Prodavač,Premium,0.0,0,117.54872746727138,0.0
-12,4,Adaptivna Prodavač,Adaptivna,0.0,0,88.97455938949786,0.0
-12,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,92.32333333333332,0.0
-12,6,Agresivna sniženа Prodavač,Agresivna sniženа,616.0431636950178,8,79.0047959661131,100.0
-12,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-12,1,Konkurentska cijena Prodavač,Konkurentska cijena,506.5597067280311,6,90.29369649800282,100.0
-12,2,Dinamička Prodavač,Dinamička,364.20137738560055,4,94.49628950426514,100.0
-12,3,Premium Prodavač,Premium,0.0,0,117.54872746727138,0.0
-12,4,Adaptivna Prodavač,Adaptivna,0.0,0,88.97455938949786,0.0
-12,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,92.32333333333332,0.0
-12,6,Agresivna sniženа Prodavač,Agresivna sniženа,616.0431636950178,8,79.0047959661131,100.0
-13,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-13,1,Konkurentska cijena Prodavač,Konkurentska cijena,581.8449957555159,7,89.04299587545967,100.0
-13,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.81344573087766,100.0
-13,3,Premium Prodavač,Premium,0.0,0,116.47500365097767,0.0
-13,4,Adaptivna Prodavač,Adaptivna,0.0,0,87.45950682944857,0.0
-13,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,91.39,0.0
-13,6,Agresivna sniženа Prodavač,Agresivna sniženа,686.3162996187723,9,78.13162996187722,100.0
-13,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-13,1,Konkurentska cijena Prodavač,Konkurentska cijena,581.8449957555159,7,89.04299587545967,100.0
-13,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.81344573087766,100.0
-13,3,Premium Prodavač,Premium,0.0,0,116.47500365097767,0.0
-13,4,Adaptivna Prodavač,Adaptivna,0.0,0,87.45950682944857,0.0
-13,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,91.39,0.0
-13,6,Agresivna sniženа Prodavač,Agresivna sniženа,686.3162996187723,9,78.13162996187722,100.0
-14,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-14,1,Konkurentska cijena Prodavač,Konkurentska cijena,654.1324937088192,8,87.75411141990918,100.0
-14,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.17564692579707,100.0
-14,3,Premium Prodavač,Premium,102.68110504730572,1,115.32551210067167,100.0
-14,4,Adaptivna Prodavač,Adaptivna,0.0,0,86.21991837122643,0.0
-14,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,90.44454545454545,0.0
-14,6,Agresivna sniženа Prodavač,Agresivna sniženа,756.5894355425268,10,77.41722141295698,100.0
-14,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-14,1,Konkurentska cijena Prodavač,Konkurentska cijena,654.1324937088192,8,87.75411141990918,100.0
-14,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.17564692579707,100.0
-14,3,Premium Prodavač,Premium,102.68110504730572,1,115.32551210067167,100.0
-14,4,Adaptivna Prodavač,Adaptivna,0.0,0,86.21991837122643,0.0
-14,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,90.44454545454545,0.0
-14,6,Agresivna sniženа Prodavač,Agresivna sniženа,756.5894355425268,10,77.41722141295698,100.0
-15,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-15,1,Konkurentska cijena Prodavač,Konkurentska cijena,724.5604213649538,9,86.51652686535385,100.0
-15,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.22721334980838,100.0
-15,3,Premium Prodavač,Premium,102.68110504730572,1,114.23813049524142,100.0
-15,4,Adaptivna Prodavač,Adaptivna,0.0,0,85.99615741545705,0.0
-15,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,89.57333333333332,0.0
-15,6,Agresivna sniženа Prodavač,Agresivna sniženа,826.8625714662812,11,76.82188095552344,100.0
-15,0,Fiksna cijena Prodavač,Fiksna cijena,400.0,4,100.0,100.0
-15,1,Konkurentska cijena Prodavač,Konkurentska cijena,724.5604213649538,9,86.51652686535385,100.0
-15,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,93.22721334980838,100.0
-15,3,Premium Prodavač,Premium,102.68110504730572,1,114.23813049524142,100.0
-15,4,Adaptivna Prodavač,Adaptivna,0.0,0,85.99615741545705,0.0
-15,5,Psihološka cijena Prodavač,Psihološka cijena,0.0,0,89.57333333333332,0.0
-15,6,Agresivna sniženа Prodavač,Agresivna sniženа,826.8625714662812,11,76.82188095552344,100.0
-16,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-16,1,Konkurentska cijena Prodavač,Konkurentska cijena,793.4069988443163,10,85.33853023962111,100.0
-16,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,92.56576582921878,100.0
-16,3,Premium Prodavač,Premium,102.68110504730572,1,113.22595687591381,100.0
-16,4,Adaptivna Prodavač,Adaptivna,0.0,0,85.05984021342229,0.0
-16,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,88.75923076923075,100.0
-16,6,Agresivna sniženа Prodavač,Agresivna sniženа,897.1357073900357,12,76.31813133769505,100.0
-16,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-16,1,Konkurentska cijena Prodavač,Konkurentska cijena,793.4069988443163,10,85.33853023962111,100.0
-16,2,Dinamička Prodavač,Dinamička,451.18638538260336,5,92.56576582921878,100.0
-16,3,Premium Prodavač,Premium,102.68110504730572,1,113.22595687591381,100.0
-16,4,Adaptivna Prodavač,Adaptivna,0.0,0,85.05984021342229,0.0
-16,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,88.75923076923075,100.0
-16,6,Agresivna sniženа Prodavač,Agresivna sniženа,897.1357073900357,12,76.31813133769505,100.0
-17,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-17,1,Konkurentska cijena Prodavač,Konkurentska cijena,860.9994793236782,11,84.22940212960489,100.0
-17,2,Dinamička Prodavač,Dinamička,534.5936584779416,6,91.95519964696008,100.0
-17,3,Premium Prodavač,Premium,102.68110504730572,1,112.30427352333936,100.0
-17,4,Adaptivna Prodavač,Adaptivna,0.0,0,84.2572826116782,0.0
-17,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,87.99,100.0
-17,6,Agresivna sniženа Prodavač,Agresivna sniženа,967.4088433137902,13,75.88634595098502,100.0
-17,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-17,1,Konkurentska cijena Prodavač,Konkurentska cijena,860.9994793236782,11,84.22940212960489,100.0
-17,2,Dinamička Prodavač,Dinamička,534.5936584779416,6,91.95519964696008,100.0
-17,3,Premium Prodavač,Premium,102.68110504730572,1,112.30427352333936,100.0
-17,4,Adaptivna Prodavač,Adaptivna,0.0,0,84.2572826116782,0.0
-17,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,87.99,100.0
-17,6,Agresivna sniženа Prodavač,Agresivna sniženа,967.4088433137902,13,75.88634595098502,100.0
-18,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-18,1,Konkurentska cijena Prodavač,Konkurentska cijena,927.8290533400406,12,83.20588282882592,100.0
-18,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,91.46519871424688,100.0
-18,3,Premium Prodavač,Premium,102.68110504730572,1,111.42768051051688,100.0
-18,4,Adaptivna Prodavač,Adaptivna,0.0,0,83.56173269016668,0.0
-18,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,87.32333333333332,100.0
-18,6,Agresivna sniženа Prodavač,Agresivna sniženа,1037.6819792375445,14,75.51213194916963,100.0
-18,0,Fiksna cijena Prodavač,Fiksna cijena,500.0,5,100.0,100.0
-18,1,Konkurentska cijena Prodavač,Konkurentska cijena,927.8290533400406,12,83.20588282882592,100.0
-18,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,91.46519871424688,100.0
-18,3,Premium Prodavač,Premium,102.68110504730572,1,111.42768051051688,100.0
-18,4,Adaptivna Prodavač,Adaptivna,0.0,0,83.56173269016668,0.0
-18,5,Psihološka cijena Prodavač,Psihološka cijena,78.99,1,87.32333333333332,100.0
-18,6,Agresivna sniženа Prodavač,Agresivna sniženа,1037.6819792375445,14,75.51213194916963,100.0
-19,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-19,1,Konkurentska cijena Prodavač,Konkurentska cijena,994.3845541081212,13,82.28086160322897,100.0
-19,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,91.11110621851188,100.0
-19,3,Premium Prodavač,Premium,102.68110504730572,1,110.63050732893636,100.0
-19,4,Adaptivna Prodavač,Adaptivna,0.0,0,82.95312650884406,0.0
-19,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,86.6926901739925,100.0
-19,6,Agresivna sniženа Prodavač,Agresivna sniženа,1107.9551151612989,15,75.18469469758118,100.0
-19,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-19,1,Konkurentska cijena Prodavač,Konkurentska cijena,994.3845541081212,13,82.28086160322897,100.0
-19,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,91.11110621851188,100.0
-19,3,Premium Prodavač,Premium,102.68110504730572,1,110.63050732893636,100.0
-19,4,Adaptivna Prodavač,Adaptivna,0.0,0,82.95312650884406,0.0
-19,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,86.6926901739925,100.0
-19,6,Agresivna sniženа Prodavač,Agresivna sniženа,1107.9551151612989,15,75.18469469758118,100.0
-20,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-20,1,Konkurentska cijena Prodavač,Konkurentska cijena,1059.6598905224605,14,81.38583396170846,100.0
-20,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,90.9500868135708,100.0
-20,3,Premium Prodavač,Premium,102.68110504730572,1,109.81732035431729,100.0
-20,4,Adaptivna Prodavač,Adaptivna,0.0,0,82.4161210547359,0.0
-20,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,86.1362403275153,100.0
-20,6,Agresivna sniženа Prodavač,Agresivna sniženа,1178.2282510850532,16,74.89577947559137,100.0
-20,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-20,1,Konkurentska cijena Prodavač,Konkurentska cijena,1059.6598905224605,14,81.38583396170846,100.0
-20,2,Dinamička Prodavač,Dinamička,618.7088432014907,7,90.9500868135708,100.0
-20,3,Premium Prodavač,Premium,102.68110504730572,1,109.81732035431729,100.0
-20,4,Adaptivna Prodavač,Adaptivna,0.0,0,82.4161210547359,0.0
-20,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,86.1362403275153,100.0
-20,6,Agresivna sniženа Prodavač,Agresivna sniženа,1178.2282510850532,16,74.89577947559137,100.0
-21,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-21,1,Konkurentska cijena Prodavač,Konkurentska cijena,1124.5098039507411,15,80.55903793503707,100.0
-21,2,Dinamička Prodavač,Dinamička,701.9647935523077,8,90.54513226289954,100.0
-21,3,Premium Prodavač,Premium,102.68110504730572,1,109.05680453290434,100.0
-21,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.93878287330641,0.0
-21,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,85.64161824175777,100.0
-21,6,Agresivna sniženа Prodavač,Agresivna sniženа,1248.5013870088076,17,74.63896594493376,100.0
-21,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-21,1,Konkurentska cijena Prodavač,Konkurentska cijena,1124.5098039507411,15,80.55903793503707,100.0
-21,2,Dinamička Prodavač,Dinamička,701.9647935523077,8,90.54513226289954,100.0
-21,3,Premium Prodavač,Premium,102.68110504730572,1,109.05680453290434,100.0
-21,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.93878287330641,0.0
-21,5,Psihološka cijena Prodavač,Psihološka cijena,156.22304278387992,2,85.64161824175777,100.0
-21,6,Agresivna sniženа Prodavač,Agresivna sniženа,1248.5013870088076,17,74.63896594493376,100.0
-22,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-22,1,Konkurentska cijena Prodavač,Konkurentska cijena,1188.2114723134814,16,79.75630605064198,100.0
-22,2,Dinamička Prodavač,Dinamička,785.3822340894428,9,90.18874767661131,100.0
-22,3,Premium Prodavač,Premium,102.68110504730572,1,108.28791050940178,100.0
-22,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.51169081623793,0.0
-22,5,Psihološka cijena Prodavač,Psihološka cijena,233.45608556775986,3,85.19906163871157,100.0
-22,6,Agresivna sniženа Prodavač,Agresivna sniženа,1318.774522932562,18,74.40918541750325,100.0
-22,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-22,1,Konkurentska cijena Prodavač,Konkurentska cijena,1188.2114723134814,16,79.75630605064198,100.0
-22,2,Dinamička Prodavač,Dinamička,785.3822340894428,9,90.18874767661131,100.0
-22,3,Premium Prodavač,Premium,102.68110504730572,1,108.28791050940178,100.0
-22,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.51169081623793,0.0
-22,5,Psihološka cijena Prodavač,Psihološka cijena,233.45608556775986,3,85.19906163871157,100.0
-22,6,Agresivna sniženа Prodavač,Agresivna sniženа,1318.774522932562,18,74.40918541750325,100.0
-23,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-23,1,Konkurentska cijena Prodavač,Konkurentska cijena,1251.2855193031487,17,78.99802154787041,100.0
-23,2,Dinamička Prodavač,Dinamička,869.6297147821153,10,89.90583020118567,100.0
-23,3,Premium Prodavač,Premium,102.68110504730572,1,107.54829341159186,100.0
-23,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.12730796487628,0.0
-23,5,Psihološka cijena Prodavač,Psihološka cijena,233.45608556775986,3,84.80076069596998,100.0
-23,6,Agresivna sniženа Prodavač,Agresivna sniženа,1389.0476588563163,19,74.20238294281582,100.0
-23,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-23,1,Konkurentska cijena Prodavač,Konkurentska cijena,1251.2855193031487,17,78.99802154787041,100.0
-23,2,Dinamička Prodavač,Dinamička,869.6297147821153,10,89.90583020118567,100.0
-23,3,Premium Prodavač,Premium,102.68110504730572,1,107.54829341159186,100.0
-23,4,Adaptivna Prodavač,Adaptivna,0.0,0,81.12730796487628,0.0
-23,5,Psihološka cijena Prodavač,Psihološka cijena,233.45608556775986,3,84.80076069596998,100.0
-23,6,Agresivna sniženа Prodavač,Agresivna sniženа,1389.0476588563163,19,74.20238294281582,100.0
-24,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-24,1,Konkurentska cijena Prodavač,Konkurentska cijena,1313.8327749691503,18,78.28277085735436,100.0
-24,2,Dinamička Prodavač,Dinamička,869.6297147821153,10,89.89646121572223,100.0
-24,3,Premium Prodavač,Premium,102.68110504730572,1,106.84070090799018,100.0
-24,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.77953300412052,0.0
-24,5,Psihološka cijena Prodavač,Psihološka cijena,310.6891283516398,4,84.44039317634665,100.0
-24,6,Agresivna sniženа Prodavač,Agresivna sniženа,1459.3207947800706,20,74.01527594190813,100.0
-24,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-24,1,Konkurentska cijena Prodavač,Konkurentska cijena,1313.8327749691503,18,78.28277085735436,100.0
-24,2,Dinamička Prodavač,Dinamička,869.6297147821153,10,89.89646121572223,100.0
-24,3,Premium Prodavač,Premium,102.68110504730572,1,106.84070090799018,100.0
-24,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.77953300412052,0.0
-24,5,Psihološka cijena Prodavač,Psihološka cijena,310.6891283516398,4,84.44039317634665,100.0
-24,6,Agresivna sniženа Prodavač,Agresivna sniženа,1459.3207947800706,20,74.01527594190813,100.0
-25,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-25,1,Konkurentska cijena Prodavač,Konkurentska cijena,1375.7591896917613,19,77.60125601840673,100.0
-25,2,Dinamička Prodavač,Dinamička,953.9986045436294,11,89.65613202206102,100.0
-25,3,Premium Prodavač,Premium,193.74936199232215,2,106.1549424748174,100.0
-25,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.463373948888,0.0
-25,5,Psihološka cijena Prodavač,Psihološka cijena,387.92217113551976,5,84.11278634032543,100.0
-25,6,Agresivna sniženа Prodavač,Agresivna sniženа,1529.593930703825,21,73.84517866835569,100.0
-25,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-25,1,Konkurentska cijena Prodavač,Konkurentska cijena,1375.7591896917613,19,77.60125601840673,100.0
-25,2,Dinamička Prodavač,Dinamička,953.9986045436294,11,89.65613202206102,100.0
-25,3,Premium Prodavač,Premium,193.74936199232215,2,106.1549424748174,100.0
-25,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.463373948888,0.0
-25,5,Psihološka cijena Prodavač,Psihološka cijena,387.92217113551976,5,84.11278634032543,100.0
-25,6,Agresivna sniženа Prodavač,Agresivna sniženа,1529.593930703825,21,73.84517866835569,100.0
-26,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-26,1,Konkurentska cijena Prodavač,Konkurentska cijena,1437.8546900967722,20,76.9810257938709,100.0
-26,2,Dinamička Prodavač,Dinamička,953.9986045436294,11,89.89439845075087,100.0
-26,3,Premium Prodavač,Premium,193.74936199232215,2,105.53669122004628,100.0
-26,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.25971587303376,0.0
-26,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.81366705526258,100.0
-26,6,Agresivna sniženа Prodavač,Agresivna sniženа,1599.8670666275793,22,73.68987246206866,100.0
-26,0,Fiksna cijena Prodavač,Fiksna cijena,600.0,6,100.0,100.0
-26,1,Konkurentska cijena Prodavač,Konkurentska cijena,1437.8546900967722,20,76.9810257938709,100.0
-26,2,Dinamička Prodavač,Dinamička,953.9986045436294,11,89.89439845075087,100.0
-26,3,Premium Prodavač,Premium,193.74936199232215,2,105.53669122004628,100.0
-26,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.25971587303376,0.0
-26,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.81366705526258,100.0
-26,6,Agresivna sniženа Prodavač,Agresivna sniženа,1599.8670666275793,22,73.68987246206866,100.0
-27,0,Fiksna cijena Prodavač,Fiksna cijena,700.0,7,100.0,100.0
-27,1,Konkurentska cijena Prodavač,Konkurentska cijena,1500.110843512942,21,76.4146845485747,100.0
-27,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.1234736554031,100.0
-27,3,Premium Prodavač,Premium,193.74936199232215,2,104.97735024278381,100.0
-27,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.0709956857361,0.0
-27,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.5394743772883,100.0
-27,6,Agresivna sniženа Prodavač,Agresivna sniženа,1670.1402025513337,23,73.54750843963893,100.0
-27,0,Fiksna cijena Prodavač,Fiksna cijena,700.0,7,100.0,100.0
-27,1,Konkurentska cijena Prodavač,Konkurentska cijena,1500.110843512942,21,76.4146845485747,100.0
-27,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.1234736554031,100.0
-27,3,Premium Prodavač,Premium,193.74936199232215,2,104.97735024278381,100.0
-27,4,Adaptivna Prodavač,Adaptivna,0.0,0,80.0709956857361,0.0
-27,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.5394743772883,100.0
-27,6,Agresivna sniženа Prodavač,Agresivna sniženа,1670.1402025513337,23,73.54750843963893,100.0
-28,0,Fiksna cijena Prodavač,Fiksna cijena,800.0,8,100.0,100.0
-28,1,Konkurentska cijena Prodavač,Konkurentska cijena,1564.3249676723708,22,75.96281194156929,100.0
-28,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.52646167604266,100.0
-28,3,Premium Prodavač,Premium,193.74936199232215,2,104.57178044608335,100.0
-28,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.98519595864805,0.0
-28,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.28721711355197,100.0
-28,6,Agresivna sniženа Prodavač,Agresivna sniženа,1740.413338475088,24,73.41653353900355,100.0
-28,0,Fiksna cijena Prodavač,Fiksna cijena,800.0,8,100.0,100.0
-28,1,Konkurentska cijena Prodavač,Konkurentska cijena,1564.3249676723708,22,75.96281194156929,100.0
-28,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.52646167604266,100.0
-28,3,Premium Prodavač,Premium,193.74936199232215,2,104.57178044608335,100.0
-28,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.98519595864805,0.0
-28,5,Psihološka cijena Prodavač,Psihološka cijena,465.15521391939967,6,83.28721711355197,100.0
-28,6,Agresivna sniženа Prodavač,Agresivna sniženа,1740.413338475088,24,73.41653353900355,100.0
-29,0,Fiksna cijena Prodavač,Fiksna cijena,900.0,9,100.0,100.0
-29,1,Konkurentska cijena Prodavač,Konkurentska cijena,1628.6905465674322,23,75.54862504705115,100.0
-29,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.908386762125,100.0
-29,3,Premium Prodavač,Premium,193.74936199232215,2,104.20450202515332,100.0
-29,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.88873243953122,0.0
-29,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,83.05436425471845,100.0
-29,6,Agresivna sniženа Prodavač,Agresivna sniženа,1810.6864743988424,25,73.29563363072474,100.0
-29,0,Fiksna cijena Prodavač,Fiksna cijena,900.0,9,100.0,100.0
-29,1,Konkurentska cijena Prodavač,Konkurentska cijena,1628.6905465674322,23,75.54862504705115,100.0
-29,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,90.908386762125,100.0
-29,3,Premium Prodavač,Premium,193.74936199232215,2,104.20450202515332,100.0
-29,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.88873243953122,0.0
-29,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,83.05436425471845,100.0
-29,6,Agresivna sniženа Prodavač,Agresivna sniženа,1810.6864743988424,25,73.29563363072474,100.0
-30,0,Fiksna cijena Prodavač,Fiksna cijena,1000.0,10,100.0,100.0
-30,1,Konkurentska cijena Prodavač,Konkurentska cijena,1694.404643591544,24,75.20950339108772,100.0
-30,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,91.33848356073872,100.0
-30,3,Premium Prodavač,Premium,193.74936199232215,2,103.93428330913481,100.0
-30,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.90847028466732,0.0
-30,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,82.8387597557985,100.0
-30,6,Agresivna sniženа Prodavač,Agresivna sniženа,1880.9596103225967,26,73.18368927120731,100.0
-30,0,Fiksna cijena Prodavač,Fiksna cijena,1000.0,10,100.0,100.0
-30,1,Konkurentska cijena Prodavač,Konkurentska cijena,1694.404643591544,24,75.20950339108772,100.0
-30,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,91.33848356073872,100.0
-30,3,Premium Prodavač,Premium,193.74936199232215,2,103.93428330913481,100.0
-30,4,Adaptivna Prodavač,Adaptivna,0.0,0,79.90847028466732,0.0
-30,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,82.8387597557985,100.0
-30,6,Agresivna sniženа Prodavač,Agresivna sniženа,1880.9596103225967,26,73.18368927120731,100.0
-31,0,Fiksna cijena Prodavač,Fiksna cijena,1100.0,11,100.0,100.0
-31,1,Konkurentska cijena Prodavač,Konkurentska cijena,1761.2473127951548,25,74.93060891817181,100.0
-31,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,91.79988676782662,100.0
-31,3,Premium Prodavač,Premium,193.74936199232215,2,103.73993019318142,100.0
-31,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.87900544059873,100.0
-31,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,82.66558976451998,100.0
-31,6,Agresivna sniženа Prodavač,Agresivna sniženа,1951.232746246351,27,73.0797409373697,100.0
-31,0,Fiksna cijena Prodavač,Fiksna cijena,1100.0,11,100.0,100.0
-31,1,Konkurentska cijena Prodavač,Konkurentska cijena,1761.2473127951548,25,74.93060891817181,100.0
-31,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,91.79988676782662,100.0
-31,3,Premium Prodavač,Premium,193.74936199232215,2,103.73993019318142,100.0
-31,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.87900544059873,100.0
-31,5,Psihološka cijena Prodavač,Psihološka cijena,542.3882567032796,7,82.66558976451998,100.0
-31,6,Agresivna sniženа Prodavač,Agresivna sniženа,1951.232746246351,27,73.0797409373697,100.0
-32,0,Fiksna cijena Prodavač,Fiksna cijena,1100.0,11,100.0,100.0
-32,1,Konkurentska cijena Prodavač,Konkurentska cijena,1828.1509087187799,26,74.67167301512193,100.0
-32,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.23371145927982,100.0
-32,3,Premium Prodavač,Premium,193.74936199232215,2,103.5615205555472,100.0
-32,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.8666681940099,100.0
-32,5,Psihološka cijena Prodavač,Psihološka cijena,620.3782567032796,8,82.50436253126067,100.0
-32,6,Agresivna sniženа Prodavač,Agresivna sniženа,2021.5058821701055,28,72.9829614541416,100.0
-32,0,Fiksna cijena Prodavač,Fiksna cijena,1100.0,11,100.0,100.0
-32,1,Konkurentska cijena Prodavač,Konkurentska cijena,1828.1509087187799,26,74.67167301512193,100.0
-32,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.23371145927982,100.0
-32,3,Premium Prodavač,Premium,193.74936199232215,2,103.5615205555472,100.0
-32,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.8666681940099,100.0
-32,5,Psihološka cijena Prodavač,Psihološka cijena,620.3782567032796,8,82.50436253126067,100.0
-32,6,Agresivna sniženа Prodavač,Agresivna sniženа,2021.5058821701055,28,72.9829614541416,100.0
-33,0,Fiksna cijena Prodavač,Fiksna cijena,1200.0,12,100.0,100.0
-33,1,Konkurentska cijena Prodavač,Konkurentska cijena,1895.284191630657,27,74.43609832439553,100.0
-33,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.32803854447505,100.0
-33,3,Premium Prodavač,Premium,193.74936199232215,2,103.4055171842998,100.0
-33,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.66524704717641,100.0
-33,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.35388378021864,100.0
-33,6,Agresivna sniženа Prodavač,Agresivna sniženа,2091.77901809386,29,72.89263393646203,100.0
-33,0,Fiksna cijena Prodavač,Fiksna cijena,1200.0,12,100.0,100.0
-33,1,Konkurentska cijena Prodavač,Konkurentska cijena,1895.284191630657,27,74.43609832439553,100.0
-33,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.32803854447505,100.0
-33,3,Premium Prodavač,Premium,193.74936199232215,2,103.4055171842998,100.0
-33,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.66524704717641,100.0
-33,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.35388378021864,100.0
-33,6,Agresivna sniženа Prodavač,Agresivna sniženа,2091.77901809386,29,72.89263393646203,100.0
-34,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-34,1,Konkurentska cijena Prodavač,Konkurentska cijena,1961.792209450413,28,74.19585346061858,100.0
-34,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.38877393844916,100.0
-34,3,Premium Prodavač,Premium,193.74936199232215,2,103.23052941474248,100.0
-34,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.47682081304185,100.0
-34,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.18869536098191,100.0
-34,6,Agresivna sniženа Prodavač,Agresivna sniženа,2162.0521540176146,30,72.80813400056824,100.0
-34,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-34,1,Konkurentska cijena Prodavač,Konkurentska cijena,1961.792209450413,28,74.19585346061858,100.0
-34,2,Dinamička Prodavač,Dinamička,1049.6198831106865,12,92.38877393844916,100.0
-34,3,Premium Prodavač,Premium,193.74936199232215,2,103.23052941474248,100.0
-34,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.47682081304185,100.0
-34,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.18869536098191,100.0
-34,6,Agresivna sniženа Prodavač,Agresivna sniženа,2162.0521540176146,30,72.80813400056824,100.0
-35,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-35,1,Konkurentska cijena Prodavač,Konkurentska cijena,2028.391280924469,29,73.97241869630791,100.0
-35,2,Dinamička Prodavač,Dinamička,1144.0205179651957,13,92.44973942075401,100.0
-35,3,Premium Prodavač,Premium,193.74936199232215,2,103.07020461403084,100.0
-35,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.30017121854071,100.0
-35,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.03383121794747,100.0
-35,6,Agresivna sniženа Prodavač,Agresivna sniženа,2232.325289941369,31,72.72891531066782,100.0
-35,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-35,1,Konkurentska cijena Prodavač,Konkurentska cijena,2028.391280924469,29,73.97241869630791,100.0
-35,2,Dinamička Prodavač,Dinamička,1144.0205179651957,13,92.44973942075401,100.0
-35,3,Premium Prodavač,Premium,193.74936199232215,2,103.07020461403084,100.0
-35,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.30017121854071,100.0
-35,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,82.03383121794747,100.0
-35,6,Agresivna sniženа Prodavač,Agresivna sniženа,2232.325289941369,31,72.72891531066782,100.0
-36,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-36,1,Konkurentska cijena Prodavač,Konkurentska cijena,2094.300435599174,30,73.74203972426211,100.0
-36,2,Dinamička Prodavač,Dinamička,1249.3423361646583,14,92.82832997306897,100.0
-36,3,Premium Prodavač,Premium,193.74936199232215,2,102.88946999193585,100.0
-36,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.39345190246495,100.0
-36,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.88835278055149,100.0
-36,6,Agresivna sniženа Prodavač,Agresivna sniženа,2302.5984258651238,32,72.65449775348863,100.0
-36,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-36,1,Konkurentska cijena Prodavač,Konkurentska cijena,2094.300435599174,30,73.74203972426211,100.0
-36,2,Dinamička Prodavač,Dinamička,1249.3423361646583,14,92.82832997306897,100.0
-36,3,Premium Prodavač,Premium,193.74936199232215,2,102.88946999193585,100.0
-36,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.39345190246495,100.0
-36,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.88835278055149,100.0
-36,6,Agresivna sniženа Prodavač,Agresivna sniženа,2302.5984258651238,32,72.65449775348863,100.0
-37,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-37,1,Konkurentska cijena Prodavač,Konkurentska cijena,2160.444057497506,31,73.53097256243072,100.0
-37,2,Dinamička Prodavač,Dinamička,1249.3423361646583,14,93.21091697858544,100.0
-37,3,Premium Prodavač,Premium,193.74936199232215,2,102.72891462654997,100.0
-37,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.410716191145,100.0
-37,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.75143189829645,100.0
-37,6,Agresivna sniženа Prodavač,Agresivna sniženа,2372.8715617888784,33,72.58445769967292,100.0
-37,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-37,1,Konkurentska cijena Prodavač,Konkurentska cijena,2160.444057497506,31,73.53097256243072,100.0
-37,2,Dinamička Prodavač,Dinamička,1249.3423361646583,14,93.21091697858544,100.0
-37,3,Premium Prodavač,Premium,193.74936199232215,2,102.72891462654997,100.0
-37,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.410716191145,100.0
-37,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.75143189829645,100.0
-37,6,Agresivna sniženа Prodavač,Agresivna sniženа,2372.8715617888784,33,72.58445769967292,100.0
-38,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-38,1,Konkurentska cijena Prodavač,Konkurentska cijena,2226.557969885364,32,73.33051147663146,100.0
-38,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.29004777489939,100.0
-38,3,Premium Prodavač,Premium,193.74936199232215,2,102.57606537989163,100.0
-38,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.25109669394101,100.0
-38,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.62233506645597,100.0
-38,6,Agresivna sniženа Prodavač,Agresivna sniženа,2443.144697712633,34,72.51841993464669,100.0
-38,0,Fiksna cijena Prodavač,Fiksna cijena,1300.0,13,100.0,100.0
-38,1,Konkurentska cijena Prodavač,Konkurentska cijena,2226.557969885364,32,73.33051147663146,100.0
-38,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.29004777489939,100.0
-38,3,Premium Prodavač,Premium,193.74936199232215,2,102.57606537989163,100.0
-38,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.25109669394101,100.0
-38,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.62233506645597,100.0
-38,6,Agresivna sniženа Prodavač,Agresivna sniženа,2443.144697712633,34,72.51841993464669,100.0
-39,0,Fiksna cijena Prodavač,Fiksna cijena,1400.0,14,100.0,100.0
-39,1,Konkurentska cijena Prodavač,Konkurentska cijena,2292.0964162670048,33,73.12545713202644,100.0
-39,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.61320957783342,100.0
-39,3,Premium Prodavač,Premium,193.74936199232215,2,102.40860599687551,100.0
-39,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.32205014691787,100.0
-39,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.50041028082887,100.0
-39,6,Agresivna sniženа Prodavač,Agresivna sniženа,2513.4178336363875,35,72.45605093434412,100.0
-39,0,Fiksna cijena Prodavač,Fiksna cijena,1400.0,14,100.0,100.0
-39,1,Konkurentska cijena Prodavač,Konkurentska cijena,2292.0964162670048,33,73.12545713202644,100.0
-39,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.61320957783342,100.0
-39,3,Premium Prodavač,Premium,193.74936199232215,2,102.40860599687551,100.0
-39,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.32205014691787,100.0
-39,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.50041028082887,100.0
-39,6,Agresivna sniženа Prodavač,Agresivna sniženа,2513.4178336363875,35,72.45605093434412,100.0
-40,0,Fiksna cijena Prodavač,Fiksna cijena,1500.0,15,100.0,100.0
-40,1,Konkurentska cijena Prodavač,Konkurentska cijena,2358.3690633431056,34,72.94974405366938,100.0
-40,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.68365821553701,100.0
-40,3,Premium Prodavač,Premium,193.74936199232215,2,102.27837360516597,100.0
-40,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.17345511021753,100.0
-40,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.38507602415459,100.0
-40,6,Agresivna sniženа Prodavač,Agresivna sniženа,2583.690969560142,36,72.39705323135522,100.0
-40,0,Fiksna cijena Prodavač,Fiksna cijena,1500.0,15,100.0,100.0
-40,1,Konkurentska cijena Prodavač,Konkurentska cijena,2358.3690633431056,34,72.94974405366938,100.0
-40,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.68365821553701,100.0
-40,3,Premium Prodavač,Premium,193.74936199232215,2,102.27837360516597,100.0
-40,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.17345511021753,100.0
-40,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.38507602415459,100.0
-40,6,Agresivna sniženа Prodavač,Agresivna sniženа,2583.690969560142,36,72.39705323135522,100.0
-41,0,Fiksna cijena Prodavač,Fiksna cijena,1600.0,16,100.0,100.0
-41,1,Konkurentska cijena Prodavač,Konkurentska cijena,2424.2771666729454,35,72.77370303557365,100.0
-41,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.99537621137488,100.0
-41,3,Premium Prodavač,Premium,193.74936199232215,2,102.14107380419792,100.0
-41,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.19707156736884,100.0
-41,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.27581199151578,100.0
-41,6,Agresivna sniženа Prodavač,Agresivna sniženа,2653.9641054838967,37,72.34116067062888,100.0
-41,0,Fiksna cijena Prodavač,Fiksna cijena,1600.0,16,100.0,100.0
-41,1,Konkurentska cijena Prodavač,Konkurentska cijena,2424.2771666729454,35,72.77370303557365,100.0
-41,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,93.99537621137488,100.0
-41,3,Premium Prodavač,Premium,193.74936199232215,2,102.14107380419792,100.0
-41,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.19707156736884,100.0
-41,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.27581199151578,100.0
-41,6,Agresivna sniženа Prodavač,Agresivna sniženа,2653.9641054838967,37,72.34116067062888,100.0
-42,0,Fiksna cijena Prodavač,Fiksna cijena,1600.0,16,100.0,100.0
-42,1,Konkurentska cijena Prodavač,Konkurentska cijena,2490.159773636964,36,72.60562752163328,100.0
-42,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.29048470332243,100.0
-42,3,Premium Prodavač,Premium,193.74936199232215,2,102.00970162688778,100.0
-42,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.28036948020042,100.0
-42,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.17215124260204,100.0
-42,6,Agresivna sniženа Prodavač,Agresivna sniženа,2724.2372414076513,38,72.288134395068,100.0
-42,0,Fiksna cijena Prodavač,Fiksna cijena,1600.0,16,100.0,100.0
-42,1,Konkurentska cijena Prodavač,Konkurentska cijena,2490.159773636964,36,72.60562752163328,100.0
-42,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.29048470332243,100.0
-42,3,Premium Prodavač,Premium,193.74936199232215,2,102.00970162688778,100.0
-42,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.28036948020042,100.0
-42,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.17215124260204,100.0
-42,6,Agresivna sniženа Prodavač,Agresivna sniženа,2724.2372414076513,38,72.288134395068,100.0
-43,0,Fiksna cijena Prodavač,Fiksna cijena,1700.0,17,100.0,100.0
-43,1,Konkurentska cijena Prodavač,Konkurentska cijena,2556.011930859306,37,72.4448306097454,100.0
-43,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.32435851025983,100.0
-43,3,Premium Prodavač,Premium,193.74936199232215,2,101.88364567696159,100.0
-43,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.14396108792053,100.0
-43,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.07367353113395,100.0
-43,6,Agresivna sniženа Prodavač,Agresivna sniženа,2794.510377331406,39,72.23775943328513,100.0
-43,0,Fiksna cijena Prodavač,Fiksna cijena,1700.0,17,100.0,100.0
-43,1,Konkurentska cijena Prodavač,Konkurentska cijena,2556.011930859306,37,72.4448306097454,100.0
-43,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.32435851025983,100.0
-43,3,Premium Prodavač,Premium,193.74936199232215,2,101.88364567696159,100.0
-43,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.14396108792053,100.0
-43,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,81.07367353113395,100.0
-43,6,Agresivna sniženа Prodavač,Agresivna sniženа,2794.510377331406,39,72.23775943328513,100.0
-44,0,Fiksna cijena Prodavač,Fiksna cijena,1800.0,18,100.0,100.0
-44,1,Konkurentska cijena Prodavač,Konkurentska cijena,2620.424600508804,38,72.2580361688094,100.0
-44,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.54137781944311,100.0
-44,3,Premium Prodavač,Premium,193.74936199232215,2,101.7131901653777,100.0
-44,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.18678751678362,100.0
-44,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,80.97999961046922,100.0
-44,6,Agresivna sniženа Prodavač,Agresivna sniženа,2794.510377331406,39,72.18984178671121,100.0
-44,0,Fiksna cijena Prodavač,Fiksna cijena,1800.0,18,100.0,100.0
-44,1,Konkurentska cijena Prodavač,Konkurentska cijena,2620.424600508804,38,72.2580361688094,100.0
-44,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.54137781944311,100.0
-44,3,Premium Prodavač,Premium,193.74936199232215,2,101.7131901653777,100.0
-44,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.18678751678362,100.0
-44,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,80.97999961046922,100.0
-44,6,Agresivna sniženа Prodavač,Agresivna sniženа,2794.510377331406,39,72.18984178671121,100.0
-45,0,Fiksna cijena Prodavač,Fiksna cijena,1900.0,19,100.0,100.0
-45,1,Konkurentska cijena Prodavač,Konkurentska cijena,2686.212565614051,39,72.11098909918299,100.0
-45,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.79966513058227,100.0
-45,3,Premium Prodavač,Premium,193.74936199232215,2,101.59769754543208,100.0
-45,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.20259296530133,100.0
-45,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,80.8907863526933,100.0
-45,6,Agresivna sniženа Prodavač,Agresivna sniženа,2864.7835132551604,40,72.1442059328313,100.0
-45,0,Fiksna cijena Prodavač,Fiksna cijena,1900.0,19,100.0,100.0
-45,1,Konkurentska cijena Prodavač,Konkurentska cijena,2686.212565614051,39,72.11098909918299,100.0
-45,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,94.79966513058227,100.0
-45,3,Premium Prodavač,Premium,193.74936199232215,2,101.59769754543208,100.0
-45,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.20259296530133,100.0
-45,5,Psihološka cijena Prodavač,Psihološka cijena,698.3682567032796,9,80.8907863526933,100.0
-45,6,Agresivna sniženа Prodavač,Agresivna sniženа,2864.7835132551604,40,72.1442059328313,100.0
-46,0,Fiksna cijena Prodavač,Fiksna cijena,2000.0,20,100.0,100.0
-46,1,Konkurentska cijena Prodavač,Konkurentska cijena,2752.1541438698373,40,71.97389108044084,100.0
-46,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.05181857866123,100.0
-46,3,Premium Prodavač,Premium,193.74936199232215,2,101.49258871939237,100.0
-46,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.26677196021491,100.0
-46,5,Psihološka cijena Prodavač,Psihološka cijena,775.6012994871595,10,80.8057225487674,100.0
-46,6,Agresivna sniženа Prodavač,Agresivna sniženа,2935.056649178915,41,72.10069267680626,100.0
-46,0,Fiksna cijena Prodavač,Fiksna cijena,2000.0,20,100.0,100.0
-46,1,Konkurentska cijena Prodavač,Konkurentska cijena,2752.1541438698373,40,71.97389108044084,100.0
-46,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.05181857866123,100.0
-46,3,Premium Prodavač,Premium,193.74936199232215,2,101.49258871939237,100.0
-46,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.26677196021491,100.0
-46,5,Psihološka cijena Prodavač,Psihološka cijena,775.6012994871595,10,80.8057225487674,100.0
-46,6,Agresivna sniženа Prodavač,Agresivna sniženа,2935.056649178915,41,72.10069267680626,100.0
-47,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-47,1,Konkurentska cijena Prodavač,Konkurentska cijena,2818.40865127183,41,71.84955665264849,100.0
-47,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.30393248223922,100.0
-47,3,Premium Prodavač,Premium,193.74936199232215,2,101.4023778394187,100.0
-47,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.31419414432524,100.0
-47,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.7245252813836,100.0
-47,6,Agresivna sniženа Prodavač,Agresivna sniženа,3005.3297851026696,42,72.05915729605509,100.0
-47,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-47,1,Konkurentska cijena Prodavač,Konkurentska cijena,2818.40865127183,41,71.84955665264849,100.0
-47,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.30393248223922,100.0
-47,3,Premium Prodavač,Premium,193.74936199232215,2,101.4023778394187,100.0
-47,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.31419414432524,100.0
-47,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.7245252813836,100.0
-47,6,Agresivna sniženа Prodavač,Agresivna sniženа,3005.3297851026696,42,72.05915729605509,100.0
-48,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-48,1,Konkurentska cijena Prodavač,Konkurentska cijena,2885.1436976644695,42,71.74073728541426,100.0
-48,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.56186076142208,100.0
-48,3,Premium Prodavač,Premium,193.74936199232215,2,101.33145167131879,100.0
-48,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.38792128113825,100.0
-48,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.64693678143908,100.0
-48,6,Agresivna sniženа Prodavač,Agresivna sniženа,-2560.034022019019,43,72.01946793222618,100.0
-49,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-49,1,Konkurentska cijena Prodavač,Konkurentska cijena,2885.1436976644695,42,71.6069987141416,100.0
-49,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.76050840992265,100.0
-49,3,Premium Prodavač,Premium,193.74936199232215,2,101.21930832738357,100.0
-49,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.44258426819219,100.0
-49,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.57272169453563,100.0
-49,6,Agresivna sniženа Prodavač,Agresivna sniženа,-2560.034022019019,43,71.98150419291159,100.0
-49,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-49,1,Konkurentska cijena Prodavač,Konkurentska cijena,2950.4649835287964,43,71.6069987141416,100.0
-49,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.76050840992265,100.0
-49,3,Premium Prodavač,Premium,193.74936199232215,2,101.21930832738357,100.0
-49,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.44258426819219,100.0
-49,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.57272169453563,100.0
-49,6,Agresivna sniženа Prodavač,Agresivna sniženа,-2489.7608860952646,44,71.98150419291159,100.0
-50,0,Fiksna cijena Prodavač,Fiksna cijena,2100.0,21,100.0,100.0
-50,1,Konkurentska cijena Prodavač,Konkurentska cijena,2950.4649835287964,43,71.47823199992627,100.0
-50,2,Dinamička Prodavač,Dinamička,1345.4019618105458,15,95.74202540876551,100.0
-50,3,Premium Prodavač,Premium,193.74936199232215,2,101.11110673593045,100.0
-50,4,Adaptivna Prodavač,Adaptivna,79.08345465074737,1,79.32304064097545,100.0
-50,5,Psihološka cijena Prodavač,Psihološka cijena,852.8343422710394,11,80.50166469643658,100.0
-50,6,Agresivna sniženа Prodavač,Agresivna sniženа,-2489.7608860952646,44,71.94515593186568,100.0
+vrijeme,prodavac_id,prodavac_ime,strategija,dobit,broj_prodaja,broj_ponuda,prosjecna_cijena,stopa_uspjeha
+7,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,7,100.0,0.0
+7,1,Konkurentska cijena Prodavač,Konkurentska cijena,460.9699947461216,5,6,93.49499912435358,83.33333333333334
+7,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,6,93.49499912435358,16.666666666666664
+7,3,Premium Prodavač,Premium,0.0,0,6,120.82675323379861,0.0
+7,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,6,90.70115622665628,33.33333333333333
+7,5,Psihološka cijena Prodavač,Psihološka cijena,88.99,1,5,94.99,20.0
+7,6,Agresivna sniženа Prodavač,Agresivna sniženа,229.4201668680946,3,5,82.52903890760136,60.0
+7,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,7,100.0,0.0
+7,1,Konkurentska cijena Prodavač,Konkurentska cijena,460.9699947461216,5,6,93.49499912435358,83.33333333333334
+7,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,6,93.49499912435358,16.666666666666664
+7,3,Premium Prodavač,Premium,0.0,0,6,120.82675323379861,0.0
+7,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,6,90.70115622665628,33.33333333333333
+7,5,Psihološka cijena Prodavač,Psihološka cijena,88.99,1,5,94.99,20.0
+7,6,Agresivna sniženа Prodavač,Agresivna sniženа,229.4201668680946,3,5,82.52903890760136,60.0
+8,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,8,100.0,0.0
+8,1,Konkurentska cijena Prodavač,Konkurentska cijena,544.813211561873,6,7,92.11617308026756,85.71428571428571
+8,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,7,92.11617308026756,14.285714285714285
+8,3,Premium Prodavač,Premium,0.0,0,7,119.32579164696861,0.0
+8,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,7,88.96161881370269,28.57142857142857
+8,5,Psihološka cijena Prodavač,Psihološka cijena,88.99,1,6,93.65666666666665,16.666666666666664
+8,6,Agresivna sniženа Prodavač,Agresivna sniženа,291.1350383244935,4,6,79.06001099906761,66.66666666666666
+8,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,8,100.0,0.0
+8,1,Konkurentska cijena Prodavač,Konkurentska cijena,544.813211561873,6,7,92.11617308026756,85.71428571428571
+8,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,7,92.11617308026756,14.285714285714285
+8,3,Premium Prodavač,Premium,0.0,0,7,119.32579164696861,0.0
+8,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,7,88.96161881370269,28.57142857142857
+8,5,Psihološka cijena Prodavač,Psihološka cijena,88.99,1,6,93.65666666666665,16.666666666666664
+8,6,Agresivna sniženа Prodavač,Agresivna sniženа,291.1350383244935,4,6,79.06001099906761,66.66666666666666
+9,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,9,100.0,0.0
+9,1,Konkurentska cijena Prodavač,Konkurentska cijena,626.5559819652701,7,8,90.81949774565877,87.5
+9,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,8,90.81949774565877,12.5
+9,3,Premium Prodavač,Premium,0.0,0,8,117.85460229691944,0.0
+9,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,8,87.15663232338719,25.0
+9,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,7,92.41857142857143,28.57142857142857
+9,6,Agresivna sniženа Prodavač,Agresivna sniženа,346.6784226352525,5,7,75.70049290073781,71.42857142857143
+9,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,9,100.0,0.0
+9,1,Konkurentska cijena Prodavač,Konkurentska cijena,626.5559819652701,7,8,90.81949774565877,87.5
+9,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,8,90.81949774565877,12.5
+9,3,Premium Prodavač,Premium,0.0,0,8,117.85460229691944,0.0
+9,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,8,87.15663232338719,25.0
+9,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,7,92.41857142857143,28.57142857142857
+9,6,Agresivna sniženа Prodavač,Agresivna sniženа,346.6784226352525,5,7,75.70049290073781,71.42857142857143
+10,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,10,100.0,0.0
+10,1,Konkurentska cijena Prodavač,Konkurentska cijena,706.2948721197412,8,9,89.58831912441569,88.88888888888889
+10,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,9,89.58831912441569,11.11111111111111
+10,3,Premium Prodavač,Premium,0.0,0,9,116.41737896487444,0.0
+10,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,9,85.67523248623361,22.22222222222222
+10,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,8,91.24,25.0
+10,6,Agresivna sniženа Prodavač,Agresivna sniženа,397.3887041858165,6,8,72.57671648196609,75.0
+10,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,10,100.0,0.0
+10,1,Konkurentska cijena Prodavač,Konkurentska cijena,706.2948721197412,8,9,89.58831912441569,88.88888888888889
+10,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,9,89.58831912441569,11.11111111111111
+10,3,Premium Prodavač,Premium,0.0,0,9,116.41737896487444,0.0
+10,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,9,85.67523248623361,22.22222222222222
+10,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,8,91.24,25.0
+10,6,Agresivna sniženа Prodavač,Agresivna sniženа,397.3887041858165,6,8,72.57671648196609,75.0
+11,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,11,100.0,0.0
+11,1,Konkurentska cijena Prodavač,Konkurentska cijena,784.1626534747828,9,10,88.41626534747829,90.0
+11,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,10,88.41626534747829,10.0
+11,3,Premium Prodavač,Premium,0.0,0,10,115.02140177299773,0.0
+11,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,10,84.49011261651076,20.0
+11,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,9,90.10111111111111,22.22222222222222
+11,6,Agresivna sniženа Prodavač,Agresivna sniženа,448.0989857363805,7,9,70.14711260069919,77.77777777777779
+11,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,11,100.0,0.0
+11,1,Konkurentska cijena Prodavač,Konkurentska cijena,784.1626534747828,9,10,88.41626534747829,90.0
+11,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,10,88.41626534747829,10.0
+11,3,Premium Prodavač,Premium,0.0,0,10,115.02140177299773,0.0
+11,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,10,84.49011261651076,20.0
+11,5,Psihološka cijena Prodavač,Psihološka cijena,173.98,2,9,90.10111111111111,22.22222222222222
+11,6,Agresivna sniženа Prodavač,Agresivna sniženа,448.0989857363805,7,9,70.14711260069919,77.77777777777779
+12,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,12,100.0,0.0
+12,1,Konkurentska cijena Prodavač,Konkurentska cijena,859.4945037500886,10,11,87.22677306818987,90.9090909090909
+12,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,11,87.22677306818987,9.090909090909092
+12,3,Premium Prodavač,Premium,0.0,0,11,113.57589757776178,0.0
+12,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,11,83.52046908673752,18.181818181818183
+12,5,Psihološka cijena Prodavač,Psihološka cijena,251.96999999999997,3,10,88.89,30.0
+12,6,Agresivna sniženа Prodavač,Agresivna sniženа,498.8092672869445,8,10,68.20342949568567,80.0
+13,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,12,100.0,0.0
+13,1,Konkurentska cijena Prodavač,Konkurentska cijena,859.4945037500886,10,11,87.22677306818987,90.9090909090909
+13,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,11,87.22677306818987,9.090909090909092
+13,3,Premium Prodavač,Premium,0.0,0,11,113.57589757776178,0.0
+13,4,Adaptivna Prodavač,Adaptivna,187.19656189806585,2,11,83.52046908673752,18.181818181818183
+13,5,Psihološka cijena Prodavač,Psihološka cijena,251.96999999999997,3,10,88.89,30.0
+13,6,Agresivna sniženа Prodavač,Agresivna sniženа,498.8092672869445,8,10,68.20342949568567,80.0
+13,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,13,100.0,0.0
+13,1,Konkurentska cijena Prodavač,Konkurentska cijena,931.1580411671847,11,12,85.92983676393204,91.66666666666666
+13,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,12,85.92983676393204,8.333333333333332
+13,3,Premium Prodavač,Premium,0.0,0,12,111.9690834613141,0.0
+13,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,12,82.71243281192648,25.0
+13,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,11,87.83027661671635,36.36363636363637
+13,6,Agresivna sniženа Prodavač,Agresivna sniženа,549.5195488375085,9,11,66.61314331885643,81.81818181818183
+14,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,14,100.0,0.0
+14,1,Konkurentska cijena Prodavač,Konkurentska cijena,931.1580411671847,11,13,84.56786080940748,84.61538461538461
+14,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,13,84.56786080940748,7.6923076923076925
+14,3,Premium Prodavač,Premium,0.0,0,13,110.26135531602198,0.0
+14,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,13,82.02870981016329,23.076923076923077
+14,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,12,86.94717379731333,33.33333333333333
+14,6,Agresivna sniženа Prodavač,Agresivna sniženа,549.5195488375085,9,12,65.28790483816539,75.0
+14,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,14,100.0,0.0
+14,1,Konkurentska cijena Prodavač,Konkurentska cijena,999.3821905222973,12,13,84.56786080940748,92.3076923076923
+14,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,13,84.56786080940748,7.6923076923076925
+14,3,Premium Prodavač,Premium,0.0,0,13,110.26135531602198,0.0
+14,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,13,82.02870981016329,23.076923076923077
+14,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,12,86.94717379731333,33.33333333333333
+14,6,Agresivna sniženа Prodavač,Agresivna sniženа,600.2298303880725,10,12,65.28790483816539,83.33333333333334
+15,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,15,100.0,0.0
+15,1,Konkurentska cijena Prodavač,Konkurentska cijena,999.3821905222973,12,14,83.2716087133108,85.71428571428571
+15,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,14,83.2716087133108,7.142857142857142
+15,3,Premium Prodavač,Premium,0.0,0,14,108.62805657766458,0.0
+15,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,14,81.44266152293771,21.428571428571427
+15,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,13,86.19993295012614,30.76923076923077
+15,6,Agresivna sniženа Prodavač,Agresivna sniženа,600.2298303880725,10,13,64.16654920065758,76.92307692307693
+15,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,15,100.0,0.0
+15,1,Konkurentska cijena Prodavač,Konkurentska cijena,1065.8025219863514,13,14,83.2716087133108,92.85714285714286
+15,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,14,83.2716087133108,7.142857142857142
+15,3,Premium Prodavač,Premium,0.0,0,14,108.62805657766458,0.0
+15,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,14,81.44266152293771,21.428571428571427
+15,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,13,86.19993295012614,30.76923076923077
+15,6,Agresivna sniženа Prodavač,Agresivna sniženа,650.9401119386365,11,13,64.16654920065758,84.61538461538461
+16,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,16,100.0,0.0
+16,1,Konkurentska cijena Prodavač,Konkurentska cijena,1065.8025219863514,13,15,81.96473503722164,86.66666666666667
+16,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,15,81.96473503722164,6.666666666666667
+16,3,Premium Prodavač,Premium,0.0,0,15,106.97114259283552,0.0
+16,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,15,80.93475300734221,20.0
+16,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,14,85.55944079539427,28.57142857142857
+16,6,Agresivna sniženа Prodavač,Agresivna sniženа,650.9401119386365,11,14,63.2053872256509,78.57142857142857
+16,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,16,100.0,0.0
+16,1,Konkurentska cijena Prodavač,Konkurentska cijena,1129.471025558325,14,15,81.96473503722164,93.33333333333333
+16,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,15,81.96473503722164,6.666666666666667
+16,3,Premium Prodavač,Premium,0.0,0,15,106.97114259283552,0.0
+16,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,15,80.93475300734221,20.0
+16,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,14,85.55944079539427,28.57142857142857
+16,6,Agresivna sniženа Prodavač,Agresivna sniženа,701.6503934892005,12,14,63.2053872256509,85.71428571428571
+17,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,17,100.0,0.0
+17,1,Konkurentska cijena Prodavač,Konkurentska cijena,1129.471025558325,14,16,80.72865701441825,87.5
+17,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,16,80.72865701441825,6.25
+17,3,Premium Prodavač,Premium,0.0,0,16,105.39954870318192,0.0
+17,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,16,80.49033305619615,18.75
+17,5,Psihološka cijena Prodavač,Psihološka cijena,329.20304278387994,4,15,85.00434759462664,26.666666666666668
+17,6,Agresivna sniženа Prodavač,Agresivna sniženа,701.6503934892005,12,15,62.37238018064511,80.0
+17,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,17,100.0,0.0
+17,1,Konkurentska cijena Prodavač,Konkurentska cijena,1191.6585122306922,15,16,80.72865701441825,93.75
+17,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,16,80.72865701441825,6.25
+17,3,Premium Prodavač,Premium,0.0,0,16,105.39954870318192,0.0
+17,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,16,80.49033305619615,18.75
+17,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,15,85.00434759462664,33.33333333333333
+17,6,Agresivna sniženа Prodavač,Agresivna sniženа,752.3606750397645,13,15,62.37238018064511,86.66666666666667
+18,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,18,100.0,0.0
+18,1,Konkurentska cijena Prodavač,Konkurentska cijena,1191.6585122306922,15,17,79.5481820633506,88.23529411764706
+18,2,Dinamička Prodavač,Dinamička,92.4954888972091,1,17,79.5481820633506,5.88235294117647
+18,3,Premium Prodavač,Premium,0.0,0,17,103.89466680162231,0.0
+18,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,17,80.09819780518491,17.647058823529413
+18,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,16,84.51864104395497,31.25
+18,6,Agresivna sniženа Prodavač,Agresivna sniženа,752.3606750397645,13,16,61.64349901626504,81.25
+18,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,18,100.0,0.0
+18,1,Konkurentska cijena Prodavač,Konkurentska cijena,1252.3190950769604,16,17,79.5481820633506,94.11764705882352
+18,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,17,79.5481820633506,11.76470588235294
+18,3,Premium Prodavač,Premium,0.0,0,17,103.89466680162231,0.0
+18,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,17,80.09819780518491,17.647058823529413
+18,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,16,84.51864104395497,31.25
+18,6,Agresivna sniženа Prodavač,Agresivna sniženа,803.0709565903285,14,16,61.64349901626504,87.5
+19,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,19,100.0,0.0
+19,1,Konkurentska cijena Prodavač,Konkurentska cijena,1252.3190950769604,16,18,78.4747832020908,88.88888888888889
+19,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,18,78.4747832020908,11.11111111111111
+19,3,Premium Prodavač,Premium,0.0,0,18,102.52529953491484,0.0
+19,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,18,79.74963313761937,16.666666666666664
+19,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,17,84.09007644042114,29.411764705882355
+19,6,Agresivna sniženа Prodavač,Agresivna sniženа,803.0709565903285,14,17,61.00036857710616,82.35294117647058
+19,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,19,100.0,0.0
+19,1,Konkurentska cijena Prodavač,Konkurentska cijena,1312.5460976376348,17,18,78.4747832020908,94.44444444444444
+19,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,18,78.4747832020908,11.11111111111111
+19,3,Premium Prodavač,Premium,0.0,0,18,102.52529953491484,0.0
+19,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,18,79.74963313761937,16.666666666666664
+19,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,17,84.09007644042114,29.411764705882355
+19,6,Agresivna sniženа Prodavač,Agresivna sniženа,853.7812381408925,15,17,61.00036857710616,88.23529411764706
+20,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,20,100.0,0.0
+20,1,Konkurentska cijena Prodavač,Konkurentska cijena,1312.5460976376348,17,19,77.47027174766193,89.47368421052632
+20,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,19,77.47027174766193,10.526315789473683
+20,3,Premium Prodavač,Premium,0.0,0,19,101.2420473134056,0.0
+20,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,19,79.4377594876923,15.789473684210526
+20,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,18,83.70913012616886,27.77777777777778
+20,6,Agresivna sniženа Prodavač,Agresivna sniženа,853.7812381408925,15,18,60.428697075631604,83.33333333333334
+20,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,20,100.0,0.0
+20,1,Konkurentska cijena Prodavač,Konkurentska cijena,1371.9351632055768,18,19,77.47027174766193,94.73684210526315
+20,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,19,77.47027174766193,10.526315789473683
+20,3,Premium Prodavač,Premium,0.0,0,19,101.2420473134056,0.0
+20,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,19,79.4377594876923,15.789473684210526
+20,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,18,83.70913012616886,27.77777777777778
+20,6,Agresivna sniženа Prodavač,Agresivna sniženа,904.4915196914565,16,18,60.428697075631604,88.88888888888889
+21,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,21,100.0,0.0
+21,1,Konkurentska cijena Prodavač,Konkurentska cijena,1371.9351632055768,18,20,76.46744952980835,90.0
+21,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,20,76.46355799367853,10.0
+21,3,Premium Prodavač,Premium,0.0,0,20,99.9520499916823,0.0
+21,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,20,79.15707320275796,15.0
+21,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,19,83.36828342394313,26.31578947368421
+21,6,Agresivna sniženа Prodavač,Agresivna sniženа,904.4915196914565,16,19,59.91720152168068,84.21052631578947
+21,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,21,100.0,0.0
+21,1,Konkurentska cijena Prodavač,Konkurentska cijena,1429.3489905961671,19,20,76.46744952980835,95.0
+21,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,20,76.46355799367853,10.0
+21,3,Premium Prodavač,Premium,0.0,0,20,99.9520499916823,0.0
+21,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,20,79.15707320275796,15.0
+21,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,19,83.36828342394313,26.31578947368421
+21,6,Agresivna sniženа Prodavač,Agresivna sniženа,955.2018012420205,17,19,59.91720152168068,89.47368421052632
+22,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,22,100.0,0.0
+22,1,Konkurentska cijena Prodavač,Konkurentska cijena,1429.3489905961671,19,21,75.56013418984558,90.47619047619048
+22,2,Dinamička Prodavač,Dinamička,153.1560717434773,2,21,75.4738308659682,9.523809523809524
+22,3,Premium Prodavač,Premium,0.0,0,21,98.65713286836201,0.0
+22,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,21,78.9031189449602,14.285714285714285
+22,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,20,83.06152139193996,25.0
+22,6,Agresivna sniženа Prodavač,Agresivna sniženа,955.2018012420205,17,20,59.45685552312485,85.0
+22,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,22,100.0,0.0
+22,1,Konkurentska cijena Prodavač,Konkurentska cijena,1486.7628179867575,20,21,75.56013418984558,95.23809523809523
+22,2,Dinamička Prodavač,Dinamička,208.83536005523877,3,21,75.4738308659682,14.285714285714285
+22,3,Premium Prodavač,Premium,0.0,0,21,98.65713286836201,0.0
+22,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,21,78.9031189449602,14.285714285714285
+22,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,20,83.06152139193996,25.0
+22,6,Agresivna sniženа Prodavač,Agresivna sniženа,1005.9120827925844,18,20,59.45685552312485,90.0
+23,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,23,100.0,0.0
+23,1,Konkurentska cijena Prodavač,Konkurentska cijena,1486.7628179867575,20,22,74.7353020626067,90.9090909090909
+23,2,Dinamička Prodavač,Dinamička,208.83536005523877,3,22,74.57407893168607,13.636363636363635
+23,3,Premium Prodavač,Premium,0.0,0,22,97.45356984924896,0.0
+23,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,22,78.67225143787134,13.636363636363635
+23,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,21,82.78397479155615,23.809523809523807
+23,6,Agresivna sniženа Prodavač,Agresivna sniženа,1005.9120827925844,18,21,59.04035200062196,85.71428571428571
+23,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,23,100.0,0.0
+23,1,Konkurentska cijena Prodavač,Konkurentska cijena,1544.1766453773478,21,22,74.7353020626067,95.45454545454545
+23,2,Dinamička Prodavač,Dinamička,264.51464836700023,4,22,74.57407893168607,18.181818181818183
+23,3,Premium Prodavač,Premium,72.17874644787466,1,22,97.45356984924896,4.545454545454546
+23,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,22,78.67225143787134,13.636363636363635
+23,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,21,82.78397479155615,23.809523809523807
+23,6,Agresivna sniženа Prodavač,Agresivna sniženа,1056.6223643431485,19,21,59.04035200062196,90.47619047619048
+24,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,24,100.0,0.0
+24,1,Konkurentska cijena Prodavač,Konkurentska cijena,1544.1766453773478,21,23,73.98219446817122,91.30434782608695
+24,2,Dinamička Prodavač,Dinamička,264.51464836700023,4,23,73.75256629603717,17.391304347826086
+24,3,Premium Prodavač,Premium,72.17874644787466,1,23,96.3544392116362,4.3478260869565215
+24,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,23,78.4614593661815,13.043478260869565
+24,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,22,82.53165970029814,22.727272727272727
+24,6,Agresivna sniženа Prodavač,Agresivna sniženа,1056.6223643431485,19,22,58.66171243471024,86.36363636363636
+24,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,24,100.0,0.0
+24,1,Konkurentska cijena Prodavač,Konkurentska cijena,1601.590472767938,22,23,73.98219446817122,95.65217391304348
+24,2,Dinamička Prodavač,Dinamička,264.51464836700023,4,23,73.75256629603717,17.391304347826086
+24,3,Premium Prodavač,Premium,72.17874644787466,1,23,96.3544392116362,4.3478260869565215
+24,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,23,78.4614593661815,13.043478260869565
+24,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,22,82.53165970029814,22.727272727272727
+24,6,Agresivna sniženа Prodavač,Agresivna sniženа,1107.3326458937127,20,22,58.66171243471024,90.9090909090909
+25,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,25,100.0,0.0
+25,1,Konkurentska cijena Prodavač,Konkurentska cijena,1601.590472767938,22,24,73.29184583993869,91.66666666666666
+25,2,Dinamička Prodavač,Dinamička,264.51464836700023,4,24,72.99951304669237,16.666666666666664
+25,3,Premium Prodavač,Premium,72.17874644787466,1,24,95.33061457460218,4.166666666666666
+25,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,24,78.26823330046581,12.5
+25,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,23,82.30128505175821,21.73913043478261
+25,6,Agresivna sniženа Prodavač,Agresivna sniženа,1107.3326458937127,20,23,58.315998048443014,86.95652173913044
+25,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,25,100.0,0.0
+25,1,Konkurentska cijena Prodavač,Konkurentska cijena,1659.0043001585284,23,24,73.29184583993869,95.83333333333334
+25,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,24,72.99951304669237,20.833333333333336
+25,3,Premium Prodavač,Premium,72.17874644787466,1,24,95.33061457460218,4.166666666666666
+25,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,24,78.26823330046581,12.5
+25,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,23,82.30128505175821,21.73913043478261
+25,6,Agresivna sniženа Prodavač,Agresivna sniženа,1158.0429274442768,21,23,58.315998048443014,91.30434782608695
+26,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,26,100.0,0.0
+26,1,Konkurentska cijena Prodavač,Konkurentska cijena,1659.0043001585284,23,25,72.65672510196475,92.0
+26,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,25,72.30670405729512,20.0
+26,3,Premium Prodavač,Premium,72.17874644787466,1,25,94.32287737414612,4.0
+26,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,25,78.09046532000738,12.0
+26,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,24,82.09010829059662,20.833333333333336
+26,6,Agresivna sniženа Prodavač,Agresivna sniženа,1158.0429274442768,21,24,57.9990931943647,87.5
+26,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,26,100.0,0.0
+26,1,Konkurentska cijena Prodavač,Konkurentska cijena,1716.4181275491187,24,25,72.65672510196475,96.0
+26,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,25,72.30670405729512,20.0
+26,3,Premium Prodavač,Premium,142.3159310110754,2,25,94.32287737414612,8.0
+26,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,25,78.09046532000738,12.0
+26,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,24,82.09010829059662,20.833333333333336
+26,6,Agresivna sniženа Prodavač,Agresivna sniženа,1208.7532089948409,22,24,57.9990931943647,91.66666666666666
+27,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,27,100.0,0.0
+27,1,Konkurentska cijena Prodavač,Konkurentska cijena,1716.4181275491187,24,26,72.07045980537343,92.3076923076923
+27,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,26,71.80422705362241,19.230769230769234
+27,3,Premium Prodavač,Premium,142.3159310110754,2,26,93.40763401185316,7.6923076923076925
+27,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,26,77.92637179958422,11.538461538461538
+27,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,25,81.89582567032795,20.0
+27,6,Agresivna sniženа Prodavač,Agresivna sniženа,1208.7532089948409,22,25,57.70754072861268,88.0
+27,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,27,100.0,0.0
+27,1,Konkurentska cijena Prodavač,Konkurentska cijena,1773.831954939709,25,26,72.07045980537343,96.15384615384616
+27,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,26,71.80422705362241,19.230769230769234
+27,3,Premium Prodavač,Premium,142.3159310110754,2,26,93.40763401185316,7.6923076923076925
+27,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,26,77.92637179958422,11.538461538461538
+27,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,25,81.89582567032795,20.0
+27,6,Agresivna sniženа Prodavač,Agresivna sniženа,1259.463490545405,23,25,57.70754072861268,92.0
+28,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,28,100.0,0.0
+28,1,Konkurentska cijena Prodavač,Konkurentska cijena,1773.831954939709,25,27,71.52762156778887,92.5925925925926
+28,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,27,71.33350050590956,18.51851851851852
+28,3,Premium Prodavač,Premium,142.3159310110754,2,27,92.55367447461413,7.4074074074074066
+28,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,27,77.77443335474794,11.11111111111111
+28,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,26,81.71648786700302,19.230769230769234
+28,6,Agresivna sniženа Prodavač,Agresivna sniženа,1259.463490545405,23,26,57.43841537561081,88.46153846153845
+28,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,28,100.0,0.0
+28,1,Konkurentska cijena Prodavač,Konkurentska cijena,1831.2457823302993,26,27,71.52762156778887,96.29629629629629
+28,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,27,71.33350050590956,18.51851851851852
+28,3,Premium Prodavač,Premium,212.66665751747433,3,27,92.55367447461413,11.11111111111111
+28,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,27,77.77443335474794,11.11111111111111
+28,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,26,81.71648786700302,19.230769230769234
+28,6,Agresivna sniženа Prodavač,Agresivna sniženа,1310.173772095969,24,26,57.43841537561081,92.3076923076923
+29,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,29,100.0,0.0
+29,1,Konkurentska cijena Prodavač,Konkurentska cijena,1831.2457823302993,26,28,71.02355749003178,92.85714285714286
+29,2,Dinamička Prodavač,Dinamička,320.1939366787617,5,28,70.91695039729292,17.857142857142858
+29,3,Premium Prodavač,Premium,212.66665751747433,3,28,91.78518004034406,10.714285714285714
+29,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,28,77.63334765597142,10.714285714285714
+29,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,27,81.55043434540588,18.51851851851852
+29,6,Agresivna sniženа Prodavač,Agresivna sniženа,1310.173772095969,24,27,57.18922523394241,88.88888888888889
+29,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,29,100.0,0.0
+29,1,Konkurentska cijena Prodavač,Konkurentska cijena,1888.6596097208896,27,28,71.02355749003178,96.42857142857143
+29,2,Dinamička Prodavač,Dinamička,379.8640341434058,6,28,70.91695039729292,21.428571428571427
+29,3,Premium Prodavač,Premium,212.66665751747433,3,28,91.78518004034406,10.714285714285714
+29,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,28,77.63334765597142,10.714285714285714
+29,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,27,81.55043434540588,18.51851851851852
+29,6,Agresivna sniženа Prodavač,Agresivna sniženа,1360.8840536465332,25,27,57.18922523394241,92.5925925925926
+30,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,30,100.0,0.0
+30,1,Konkurentska cijena Prodavač,Konkurentska cijena,1888.6596097208896,27,29,70.55425645212,93.10344827586206
+30,2,Dinamička Prodavač,Dinamička,379.8640341434058,6,29,70.53635262308181,20.689655172413794
+30,3,Premium Prodavač,Premium,212.66665751747433,3,29,91.07828610402557,10.344827586206897
+30,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,29,77.50199200538637,10.344827586206897
+30,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,28,81.3962417896371,17.857142857142858
+30,6,Agresivna sniženа Prodavač,Agresivna sniženа,1360.8840536465332,25,28,56.95783438810747,89.28571428571429
+30,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,30,100.0,0.0
+30,1,Konkurentska cijena Prodavač,Konkurentska cijena,1946.07343711148,28,29,70.55425645212,96.55172413793103
+30,2,Dinamička Prodavač,Dinamička,439.7436490885762,7,29,70.53635262308181,24.137931034482758
+30,3,Premium Prodavač,Premium,283.951913404582,4,29,91.07828610402557,13.793103448275861
+30,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,29,77.50199200538637,10.344827586206897
+30,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,28,81.3962417896371,17.857142857142858
+30,6,Agresivna sniženа Prodavač,Agresivna sniženа,1411.5943351970973,26,28,56.95783438810747,92.85714285714286
+31,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,31,100.0,0.0
+31,1,Konkurentska cijena Prodavač,Konkurentska cijena,1946.07343711148,28,30,70.11624215006901,93.33333333333333
+31,2,Dinamička Prodavač,Dinamička,439.7436490885762,7,30,70.18691499694522,23.333333333333332
+31,3,Premium Prodavač,Premium,283.951913404582,4,30,90.4254076719463,13.333333333333334
+31,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,30,77.37939339817368,10.0
+31,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,29,81.2526832032317,17.24137931034483
+31,6,Agresivna sniženа Prodavač,Agresivna sniženа,1411.5943351970973,26,29,56.74240153164046,89.65517241379311
+31,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,31,100.0,0.0
+31,1,Konkurentska cijena Prodavač,Konkurentska cijena,2003.4872645020703,29,30,70.11624215006901,96.66666666666667
+31,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,30,70.18691499694522,26.666666666666668
+31,3,Premium Prodavač,Premium,283.951913404582,4,30,90.4254076719463,13.333333333333334
+31,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,30,77.37939339817368,10.0
+31,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,29,81.2526832032317,17.24137931034483
+31,6,Agresivna sniženа Prodavač,Agresivna sniženа,1462.3046167476614,27,29,56.74240153164046,93.10344827586206
+32,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,32,100.0,0.0
+32,1,Konkurentska cijena Prodavač,Konkurentska cijena,2003.4872645020703,29,31,69.70648683524713,93.54838709677419
+32,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,31,69.87584445862846,25.806451612903224
+32,3,Premium Prodavač,Premium,283.951913404582,4,31,89.83348700622784,12.903225806451612
+32,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,31,77.26470437852308,9.67741935483871
+32,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,30,81.1186951892533,16.666666666666664
+32,6,Agresivna sniženа Prodavač,Agresivna sniženа,1462.3046167476614,27,30,56.54133086560458,90.0
+32,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,32,100.0,0.0
+32,1,Konkurentska cijena Prodavač,Konkurentska cijena,2060.9010918926606,30,31,69.70648683524713,96.7741935483871
+32,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,31,69.87584445862846,25.806451612903224
+32,3,Premium Prodavač,Premium,283.951913404582,4,31,89.83348700622784,12.903225806451612
+32,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,31,77.26470437852308,9.67741935483871
+32,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,30,81.1186951892533,16.666666666666664
+32,6,Agresivna sniženа Prodavač,Agresivna sniženа,1513.0148982982255,28,30,56.54133086560458,93.33333333333333
+33,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,33,100.0,0.0
+33,1,Konkurentska cijena Prodavač,Konkurentska cijena,2060.9010918926606,30,32,69.32234122760161,93.75
+33,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,32,69.43220207903889,25.0
+33,3,Premium Prodavač,Premium,283.951913404582,4,32,89.26885629078632,12.5
+33,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,32,77.15718342260062,9.375
+33,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,31,80.99335156327352,16.129032258064516
+33,6,Agresivna sniženа Prodavač,Agresivna sniženа,1513.0148982982255,28,31,56.353232500603276,90.32258064516128
+33,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,33,100.0,0.0
+33,1,Konkurentska cijena Prodavač,Konkurentska cijena,2118.314919283251,31,32,69.32234122760161,96.875
+33,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,32,69.43220207903889,25.0
+33,3,Premium Prodavač,Premium,283.951913404582,4,32,89.26885629078632,12.5
+33,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,32,77.15718342260062,9.375
+33,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,31,80.99335156327352,16.129032258064516
+33,6,Agresivna sniženа Prodavač,Agresivna sniženа,1563.7251798487896,29,31,56.353232500603276,93.54838709677419
+34,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,34,100.0,0.0
+34,1,Konkurentska cijena Prodavač,Konkurentska cijena,2118.314919283251,31,33,68.9614771719346,93.93939393939394
+34,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,33,69.01544711639411,24.242424242424242
+34,3,Premium Prodavač,Premium,283.951913404582,4,33,88.73844561870489,12.121212121212121
+34,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,33,77.05617888824925,9.090909090909092
+34,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,32,80.87584191391744,15.625
+34,6,Agresivna sniženа Prodavač,Agresivna sniženа,1563.7251798487896,29,32,56.17689028341452,90.625
+34,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,34,100.0,0.0
+34,1,Konkurentska cijena Prodavač,Konkurentska cijena,2175.7287466738417,32,33,68.9614771719346,96.96969696969697
+34,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,33,69.01544711639411,24.242424242424242
+34,3,Premium Prodavač,Premium,355.71721751668116,5,33,88.73844561870489,15.151515151515152
+34,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,33,77.05617888824925,9.090909090909092
+34,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,32,80.87584191391744,15.625
+34,6,Agresivna sniženа Prodavač,Agresivna sniženа,1614.4354613993537,30,32,56.17689028341452,93.75
+35,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,35,100.0,0.0
+35,1,Konkurentska cijena Prodavač,Konkurentska cijena,2175.7287466738417,32,34,68.62184041365978,94.11764705882352
+35,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,34,68.62320715155198,23.52941176470588
+35,3,Premium Prodavač,Premium,355.71721751668116,5,34,88.2422284412108,14.705882352941178
+35,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,34,76.961115797095,8.823529411764707
+35,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,33,80.76545406149206,15.151515151515152
+35,6,Agresivna sniženа Prodavač,Agresivna sniženа,1614.4354613993537,30,33,56.01123547332815,90.9090909090909
+35,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,35,100.0,0.0
+35,1,Konkurentska cijena Prodavač,Konkurentska cijena,2233.142574064432,33,34,68.62184041365978,97.05882352941177
+35,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,34,68.62320715155198,23.52941176470588
+35,3,Premium Prodavač,Premium,355.71721751668116,5,34,88.2422284412108,14.705882352941178
+35,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,34,76.961115797095,8.823529411764707
+35,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,33,80.76545406149206,15.151515151515152
+35,6,Agresivna sniženа Prodavač,Agresivna sniženа,1665.1457429499178,31,33,56.01123547332815,93.93939393939394
+36,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,36,100.0,0.0
+36,1,Konkurentska cijena Prodavač,Konkurentska cijena,2233.142574064432,33,35,68.30161147014353,94.28571428571428
+36,2,Dinamička Prodavač,Dinamička,499.79687292756034,8,35,68.25338089898653,22.857142857142858
+36,3,Premium Prodavač,Premium,355.71721751668116,5,35,87.77436653100207,14.285714285714285
+36,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,35,76.87148488257816,8.571428571428571
+36,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,34,80.66155961215054,14.705882352941178
+36,6,Agresivna sniženа Prodavač,Agresivna sniženа,1665.1457429499178,31,34,55.85532506383509,91.17647058823529
+36,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,36,100.0,0.0
+36,1,Konkurentska cijena Prodavač,Konkurentska cijena,2290.5564014550228,34,35,68.30161147014353,97.14285714285714
+36,2,Dinamička Prodavač,Dinamička,555.4761612393219,9,35,68.25338089898653,25.71428571428571
+36,3,Premium Prodavač,Premium,355.71721751668116,5,35,87.77436653100207,14.285714285714285
+36,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,35,76.87148488257816,8.571428571428571
+36,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,34,80.66155961215054,14.705882352941178
+36,6,Agresivna sniženа Prodavač,Agresivna sniženа,1665.1457429499178,31,34,55.85532506383509,91.17647058823529
+37,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,37,100.0,0.0
+37,1,Konkurentska cijena Prodavač,Konkurentska cijena,2290.5564014550228,34,36,67.99917302348928,94.44444444444444
+37,2,Dinamička Prodavač,Dinamička,555.4761612393219,9,36,67.9041005493414,25.0
+37,3,Premium Prodavač,Premium,355.71721751668116,5,36,87.30702570227258,13.88888888888889
+37,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,36,76.78683346331223,8.333333333333332
+37,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,35,80.56360198848567,14.285714285714285
+37,6,Agresivna sniženа Prodavač,Agresivna sniženа,1665.1457429499178,31,35,55.70832382059877,88.57142857142857
+37,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,37,100.0,0.0
+37,1,Konkurentska cijena Prodavač,Konkurentska cijena,2347.9702288456133,35,36,67.99917302348928,97.22222222222221
+37,2,Dinamička Prodavač,Dinamička,611.1554495510834,10,36,67.9041005493414,27.77777777777778
+37,3,Premium Prodavač,Premium,355.71721751668116,5,36,87.30702570227258,13.88888888888889
+37,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,36,76.78683346331223,8.333333333333332
+37,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,35,80.56360198848567,14.285714285714285
+37,6,Agresivna sniženа Prodavač,Agresivna sniženа,1715.856024500482,32,35,55.70832382059877,91.42857142857143
+38,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,38,100.0,0.0
+38,1,Konkurentska cijena Prodavač,Konkurentska cijena,2347.9702288456133,35,37,67.7130826009785,94.5945945945946
+38,2,Dinamička Prodavač,Dinamička,611.1554495510834,10,37,67.65426847364753,27.027027027027028
+38,3,Premium Prodavač,Premium,355.71721751668116,5,37,86.83477384122881,13.513513513513514
+38,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,37,76.70675779643908,8.108108108108109
+38,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,36,80.4710864550244,13.88888888888889
+38,6,Agresivna sniženа Prodavač,Agresivna sniženа,1715.856024500482,32,36,55.56948931309781,88.88888888888889
+38,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,38,100.0,0.0
+38,1,Konkurentska cijena Prodavač,Konkurentska cijena,2405.384056236204,36,37,67.7130826009785,97.2972972972973
+38,2,Dinamička Prodavač,Dinamička,669.8157632997519,11,37,67.65426847364753,29.72972972972973
+38,3,Premium Prodavač,Premium,355.71721751668116,5,37,86.83477384122881,13.513513513513514
+38,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,37,76.70675779643908,8.108108108108109
+38,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,36,80.4710864550244,13.88888888888889
+38,6,Agresivna sniženа Prodavač,Agresivna sniženа,1766.566306051046,33,36,55.56948931309781,91.66666666666666
+39,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,39,100.0,0.0
+39,1,Konkurentska cijena Prodavač,Konkurentska cijena,2405.384056236204,36,38,67.44204956912618,94.73684210526315
+39,2,Dinamička Prodavač,Dinamička,669.8157632997519,11,38,67.41590089370555,28.947368421052634
+39,3,Premium Prodavač,Premium,355.71721751668116,5,38,86.38537191169308,13.157894736842104
+39,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,38,76.63089663834872,7.894736842105263
+39,5,Psihološka cijena Prodavač,Psihološka cijena,406.43608556775985,5,37,80.3835717612097,13.513513513513514
+39,6,Agresivna sniženа Prodavač,Agresivna sniženа,1766.566306051046,33,37,55.438159373569874,89.1891891891892
+39,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,39,100.0,0.0
+39,1,Konkurentska cijena Prodavač,Konkurentska cijena,2462.7978836267944,37,38,67.44204956912618,97.36842105263158
+39,2,Dinamička Prodavač,Dinamička,728.4120637356041,12,38,67.41590089370555,31.57894736842105
+39,3,Premium Prodavač,Premium,355.71721751668116,5,38,86.38537191169308,13.157894736842104
+39,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,38,76.63089663834872,7.894736842105263
+39,5,Psihološka cijena Prodavač,Psihološka cijena,483.66912835163976,6,37,80.3835717612097,16.216216216216218
+39,6,Agresivna sniženа Prodavač,Agresivna sniženа,1817.2765876016101,34,37,55.438159373569874,91.8918918918919
+40,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,40,100.0,0.0
+40,1,Konkurentska cijena Prodavač,Konkurentska cijena,2462.7978836267944,37,39,67.18491566711245,94.87179487179486
+40,2,Dinamička Prodavač,Dinamička,728.4120637356041,12,39,67.2234997662243,30.76923076923077
+40,3,Premium Prodavač,Premium,355.71721751668116,5,39,85.99918584686142,12.82051282051282
+40,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,39,76.55892579605785,7.6923076923076925
+40,5,Psihološka cijena Prodavač,Psihološka cijena,483.66912835163976,6,38,80.30066310391155,15.789473684210526
+40,6,Agresivna sniženа Prodavač,Agresivna sniženа,1817.2765876016101,34,38,55.31374153612235,89.47368421052632
+40,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,40,100.0,0.0
+40,1,Konkurentska cijena Prodavač,Konkurentska cijena,2520.211711017385,38,39,67.18491566711245,97.43589743589743
+40,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,39,67.2234997662243,33.33333333333333
+40,3,Premium Prodavač,Premium,355.71721751668116,5,39,85.99918584686142,12.82051282051282
+40,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,39,76.55892579605785,7.6923076923076925
+40,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,38,80.30066310391155,18.421052631578945
+40,6,Agresivna sniženа Prodavač,Agresivna sniženа,1867.9868691521742,35,38,55.31374153612235,92.10526315789474
+41,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,41,100.0,0.0
+41,1,Konkurentska cijena Prodavač,Konkurentska cijena,2520.211711017385,38,40,66.94063846019937,95.0
+41,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,40,67.07880900799572,32.5
+41,3,Premium Prodavač,Premium,355.71721751668116,5,40,85.6776546958411,12.5
+41,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,40,76.49055349588153,7.5
+41,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,39,80.2220061726287,17.94871794871795
+41,6,Agresivna sniženа Prodavač,Agresivna sniženа,1867.9868691521742,35,39,55.195704100595215,89.74358974358975
+41,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,41,100.0,0.0
+41,1,Konkurentska cijena Prodavač,Konkurentska cijena,2577.6255384079755,39,40,66.94063846019937,97.5
+41,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,40,67.07880900799572,32.5
+41,3,Premium Prodavač,Premium,355.71721751668116,5,40,85.6776546958411,12.5
+41,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,40,76.49055349588153,7.5
+41,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,39,80.2220061726287,17.94871794871795
+41,6,Agresivna sniženа Prodavač,Agresivna sniženа,1918.6971507027383,36,39,55.195704100595215,92.3076923076923
+42,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,42,100.0,0.0
+42,1,Konkurentska cijena Prodavač,Konkurentska cijena,2577.6255384079755,39,41,66.70827721459915,95.1219512195122
+42,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,41,66.91421563591292,31.70731707317073
+42,3,Premium Prodavač,Premium,355.71721751668116,5,41,85.33971192023408,12.195121951219512
+42,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,41,76.42551642986015,7.317073170731707
+42,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,40,80.14728208790996,17.5
+42,6,Agresivna sniženа Prodavač,Agresivna sniženа,1918.6971507027383,36,40,55.08356853684442,90.0
+42,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,42,100.0,0.0
+42,1,Konkurentska cijena Prodavač,Konkurentska cijena,2635.039365798566,40,41,66.70827721459915,97.5609756097561
+42,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,41,66.91421563591292,31.70731707317073
+42,3,Premium Prodavač,Premium,355.71721751668116,5,41,85.33971192023408,12.195121951219512
+42,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,41,76.42551642986015,7.317073170731707
+42,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,40,80.14728208790996,17.5
+42,6,Agresivna sniženа Prodavač,Agresivna sniženа,1969.4074322533024,37,40,55.08356853684442,92.5
+43,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,43,100.0,0.0
+43,1,Konkurentska cijena Prodavač,Konkurentska cijena,2635.039365798566,40,42,66.48698079021798,95.23809523809523
+43,2,Dinamička Prodavač,Dinamička,788.3243206575409,13,42,66.64671736629028,30.952380952380953
+43,3,Premium Prodavač,Premium,355.71721751668116,5,42,85.01786165775121,11.904761904761903
+43,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,42,76.36357636698264,7.142857142857142
+43,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,41,80.0762030804946,17.073170731707318
+43,6,Agresivna sniženа Prodavač,Agresivna sniženа,1969.4074322533024,37,41,54.97690300059368,90.2439024390244
+43,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,43,100.0,0.0
+43,1,Konkurentska cijena Prodavač,Konkurentska cijena,2692.4531931891565,41,42,66.48698079021798,97.61904761904762
+43,2,Dinamička Prodavač,Dinamička,844.0036089693024,14,42,66.64671736629028,33.33333333333333
+43,3,Premium Prodavač,Premium,355.71721751668116,5,42,85.01786165775121,11.904761904761903
+43,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,42,76.36357636698264,7.142857142857142
+43,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,41,80.0762030804946,17.073170731707318
+43,6,Agresivna sniženа Prodavač,Agresivna sniženа,2020.1177138038665,38,41,54.97690300059368,92.6829268292683
+44,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,44,100.0,0.0
+44,1,Konkurentska cijena Prodavač,Konkurentska cijena,2692.4531931891565,41,43,66.27597722278479,95.34883720930233
+44,2,Dinamička Prodavač,Dinamička,844.0036089693024,14,43,66.39166087665006,32.55813953488372
+44,3,Premium Prodavač,Premium,355.71721751668116,5,43,84.70123764898844,11.627906976744185
+44,4,Adaptivna Prodavač,Adaptivna,261.02059568707097,3,43,76.30451723726225,6.976744186046512
+44,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,42,80.00850878771806,16.666666666666664
+44,6,Agresivna sniženа Prodavač,Agresivna sniženа,2020.1177138038665,38,42,54.87531677559297,90.47619047619048
+44,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,44,100.0,0.0
+44,1,Konkurentska cijena Prodavač,Konkurentska cijena,2749.867020579747,42,43,66.27597722278479,97.67441860465115
+44,2,Dinamička Prodavač,Dinamička,899.6828972810639,15,43,66.39166087665006,34.883720930232556
+44,3,Premium Prodavač,Premium,355.71721751668116,5,43,84.70123764898844,11.627906976744185
+44,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,43,76.30451723726225,9.30232558139535
+44,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,42,80.00850878771806,16.666666666666664
+44,6,Agresivna sniženа Prodavač,Agresivna sniženа,2070.8279953544306,39,42,54.87531677559297,92.85714285714286
+45,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,45,100.0,0.0
+45,1,Konkurentska cijena Prodavač,Konkurentska cijena,2749.867020579747,42,44,66.07456472659857,95.45454545454545
+45,2,Dinamička Prodavač,Dinamička,899.6828972810639,15,44,66.14819786381169,34.090909090909086
+45,3,Premium Prodavač,Premium,355.71721751668116,5,44,84.43183767505357,11.363636363636363
+45,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,44,76.24814261343822,9.090909090909092
+45,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,43,79.94396306669857,16.27906976744186
+45,6,Agresivna sniženа Prodavač,Agresivna sniženа,2070.8279953544306,39,43,54.778455491289975,90.69767441860465
+45,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,45,100.0,0.0
+45,1,Konkurentska cijena Prodavač,Konkurentska cijena,2807.2808479703376,43,44,66.07456472659857,97.72727272727273
+45,2,Dinamička Prodavač,Dinamička,955.3621855928254,16,44,66.14819786381169,36.36363636363637
+45,3,Premium Prodavač,Premium,355.71721751668116,5,44,84.43183767505357,11.363636363636363
+45,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,44,76.24814261343822,9.090909090909092
+45,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,43,79.94396306669857,16.27906976744186
+45,6,Agresivna sniženа Prodavač,Agresivna sniženа,2121.5382769049947,40,43,54.778455491289975,93.02325581395348
+46,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,46,100.0,0.0
+46,1,Konkurentska cijena Prodavač,Konkurentska cijena,2807.2808479703376,43,45,65.8821038969095,95.55555555555556
+46,2,Dinamička Prodavač,Dinamička,955.3621855928254,16,45,65.91555542932169,35.55555555555556
+46,3,Premium Prodavač,Premium,355.71721751668116,5,45,84.13343355180717,11.11111111111111
+46,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,45,76.19427352845082,8.88888888888889
+46,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,44,79.88235124208906,15.909090909090908
+46,6,Agresivna sniženа Prodavač,Agresivna sniženа,2121.5382769049947,40,44,54.685996992637115,90.9090909090909
+46,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,46,100.0,0.0
+46,1,Konkurentska cijena Prodavač,Konkurentska cijena,2864.694675360928,44,45,65.8821038969095,97.77777777777777
+46,2,Dinamička Prodavač,Dinamička,955.3621855928254,16,45,65.91555542932169,35.55555555555556
+46,3,Premium Prodavač,Premium,355.71721751668116,5,45,84.13343355180717,11.11111111111111
+46,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,45,76.19427352845082,8.88888888888889
+46,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,44,79.88235124208906,15.909090909090908
+46,6,Agresivna sniženа Prodavač,Agresivna sniženа,2172.248558455559,41,44,54.685996992637115,93.18181818181817
+47,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,47,100.0,0.0
+47,1,Konkurentska cijena Prodavač,Konkurentska cijena,2864.694675360928,44,46,65.69801092938083,95.65217391304348
+47,2,Dinamička Prodavač,Dinamička,955.3621855928254,16,46,65.69302788328775,34.78260869565217
+47,3,Premium Prodavač,Premium,355.71721751668116,5,46,83.84639689989044,10.869565217391305
+47,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,46,76.1427465775933,8.695652173913043
+47,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,45,79.82347772079554,15.555555555555555
+47,6,Agresivna sniženа Prodavač,Agresivna sniženа,2172.248558455559,41,45,54.597647760591045,91.11111111111111
+47,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,47,100.0,0.0
+47,1,Konkurentska cijena Prodavač,Konkurentska cijena,2922.1085027515187,45,46,65.69801092938083,97.82608695652173
+47,2,Dinamička Prodavač,Dinamička,1011.041473904587,17,46,65.69302788328775,36.95652173913043
+47,3,Premium Prodavač,Premium,355.71721751668116,5,46,83.84639689989044,10.869565217391305
+47,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,46,76.1427465775933,8.695652173913043
+47,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,45,79.82347772079554,15.555555555555555
+47,6,Agresivna sniženа Prodavač,Agresivna sniženа,2222.958840006123,42,45,54.597647760591045,93.33333333333333
+48,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,48,100.0,0.0
+48,1,Konkurentska cijena Prodavač,Konkurentska cijena,2922.1085027515187,45,47,65.52175170515125,95.74468085106383
+48,2,Dinamička Prodavač,Dinamička,1011.041473904587,17,47,65.52862967591295,36.17021276595745
+48,3,Premium Prodavač,Premium,355.71721751668116,5,47,83.53067599666763,10.638297872340425
+48,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,47,76.0934122629425,8.51063829787234
+48,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,46,79.7671639178191,15.217391304347828
+48,6,Agresivna sniženа Prodavač,Agresivna sniženа,-1843.8119443326814,42,46,54.513139799503506,91.30434782608695
+48,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,48,100.0,0.0
+48,1,Konkurentska cijena Prodavač,Konkurentska cijena,2979.5223301421092,46,47,65.52175170515125,97.87234042553192
+48,2,Dinamička Prodavač,Dinamička,1011.041473904587,17,47,65.52862967591295,36.17021276595745
+48,3,Premium Prodavač,Premium,355.71721751668116,5,47,83.53067599666763,10.638297872340425
+48,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,47,76.0934122629425,8.51063829787234
+48,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,46,79.7671639178191,15.217391304347828
+48,6,Agresivna sniženа Prodavač,Agresivna sniženа,-1793.1016627821173,43,46,54.513139799503506,93.47826086956522
+49,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,49,100.0,0.0
+49,1,Konkurentska cijena Prodavač,Konkurentska cijena,2979.5223301421092,46,48,65.35283661526454,95.83333333333334
+49,2,Dinamička Prodavač,Dinamička,1011.041473904587,17,48,65.3234350641598,35.41666666666667
+49,3,Premium Prodavač,Premium,355.71721751668116,5,48,83.23683870639165,10.416666666666668
+49,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,48,76.04613354473545,8.333333333333332
+49,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,47,79.71324644688424,14.893617021276595
+49,6,Agresivna sniženа Prodavač,Agresivna sniženа,-1793.1016627821173,43,47,54.4322279218665,91.48936170212765
+49,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,49,100.0,0.0
+49,1,Konkurentska cijena Prodavač,Konkurentska cijena,3036.9361575327,47,48,65.35283661526454,97.91666666666666
+49,2,Dinamička Prodavač,Dinamička,1066.7207622163485,18,48,65.3234350641598,37.5
+49,3,Premium Prodavač,Premium,355.71721751668116,5,48,83.23683870639165,10.416666666666668
+49,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,48,76.04613354473545,8.333333333333332
+49,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,47,79.71324644688424,14.893617021276595
+49,6,Agresivna sniženа Prodavač,Agresivna sniženа,-1742.3913812315532,44,47,54.4322279218665,93.61702127659575
+50,0,Fiksna cijena Prodavač,Fiksna cijena,0.0,0,50,100.0,0.0
+50,1,Konkurentska cijena Prodavač,Konkurentska cijena,3036.9361575327,47,49,65.19081601884261,95.91836734693877
+50,2,Dinamička Prodavač,Dinamička,1066.7207622163485,18,49,65.12661574268228,36.734693877551024
+50,3,Premium Prodavač,Premium,355.71721751668116,5,49,82.95278235260801,10.204081632653061
+50,4,Adaptivna Prodavač,Adaptivna,334.8446294760761,4,49,76.00078457012872,8.16326530612245
+50,5,Psihološka cijena Prodavač,Psihološka cijena,560.9021711355197,7,48,79.66157553723828,14.583333333333334
+50,6,Agresivna sniženа Prodavač,Agresivna sniženа,-1742.3913812315532,44,48,54.35468737246435,91.66666666666666
