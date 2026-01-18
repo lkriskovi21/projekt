@@ -202,17 +202,14 @@ class TrzisteAgent(Agent):
         return info
     
     async def setup(self):
-        # Periodični trgovački ciklusi
         trading = TradingBehaviour(period=1.0, start_at=datetime.now() + timedelta(seconds=1))
         self.add_behaviour(trading)
-        
-        # Template za primanje ponuda
+
         template_propose = Template()
         template_propose.set_metadata("performative", "propose")
         ponude = PonudePrimanjeBehaviour()
         self.add_behaviour(ponude, template_propose)
-        
-        # Template za primanje accept-proposal poruka
+
         template_accept = Template()
         template_accept.set_metadata("performative", "accept-proposal")
         transakcije = TransakcijeBehaviour()
@@ -291,12 +288,10 @@ class TransakcijeBehaviour(CyclicBehaviour):
             kolicina = data["kolicina"]
             tip_proizvoda = data["tip_proizvoda"]
             
-            # Pronađi ponudu
             ponuda_data = next((p for p in self.agent.trenutne_ponude 
                                if p["prodavac_id"] == prodavac_id), None)
             
             if ponuda_data:
-                # Zabilježi transakciju
                 transakcija = Transakcija(
                     vrijeme=self.agent.trziste.vrijeme,
                     prodavac_id=prodavac_id,
@@ -339,5 +334,4 @@ class TransakcijeBehaviour(CyclicBehaviour):
                 })
                 await self.send(kupac_msg)
                 
-                # Ukloni ponudu
                 self.agent.trenutne_ponude.remove(ponuda_data)

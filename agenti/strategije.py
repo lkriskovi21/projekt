@@ -42,13 +42,10 @@ class KonkurentskaCijenaStrategija(Strategija):
             return self.bazna_cijena
         cijena = prosjecna * (1 - self.postotak_ispod_prosjeka)
         
-        # Osiguraj minimalnu maržu
         minimalna_cijena = prodavac.troskovi_proizvodnje * 1.05
         return max(cijena, minimalna_cijena)
     
     def prilagodi_strategiju(self, trziste, prodavac, uspjeh: bool):
-        # Ako prodaja uspije, smanji postotak (budi agresivniji)
-        # Ako ne uspije, povećaj postotak (budi konzervativniji)
         if uspjeh:
             self.postotak_ispod_prosjeka = min(0.15, self.postotak_ispod_prosjeka + 0.01)
         else:
@@ -149,7 +146,6 @@ class AdaptivnaStrategija(Strategija):
         return max(cijena, minimalna_cijena)
     
     def prilagodi_strategiju(self, trziste, prodavac, uspjeh: bool):
-        # Bilježi uspjehe i neuspjehe za učenje
         zadnja_cijena = prodavac.zadnja_ponudena_cijena
         
         if uspjeh:

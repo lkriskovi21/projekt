@@ -28,11 +28,11 @@ class Prodavac:
         self.ukupna_zarada = 0.0
         self.ukupni_troskovi = 0.0
         self.broj_prodaja = 0
-        self.broj_ponuda = 0  # NOVO: Ukupan broj pokušaja prodaje
+        self.broj_ponuda = 0  
         self.povijest_cijena: List[float] = []
         self.zadnja_ponudena_cijena: Optional[float] = None
         self.trenutna_zaliha = kapacitet_proizvodnje
-        self.ponuda_u_ovom_koraku = False  # NOVO: Da li je ponudio u ovom koraku
+        self.ponuda_u_ovom_koraku = False 
         
     def proizvedi(self):
         if self.trenutna_zaliha < self.kapacitet_proizvodnje * 0.5:
@@ -50,7 +50,6 @@ class Prodavac:
         self.zadnja_ponudena_cijena = cijena
         self.povijest_cijena.append(cijena)
         
-        # IZMIJENJENO: Bilježi da je napravio ponudu
         self.ponuda_u_ovom_koraku = True
         self.broj_ponuda += 1
         
@@ -76,7 +75,6 @@ class Prodavac:
     def resetiraj_korak(self):
         """Resetira flag za novi korak - NE resetira broj_ponuda!"""
         self.ponuda_u_ovom_koraku = False
-        # broj_ponuda je kumulativna statistika kroz cijelu simulaciju
     
     def dobit(self) -> float:
         """Izračunava trenutnu dobit"""
@@ -125,10 +123,10 @@ class Prodavac:
         self.ukupna_zarada = 0.0
         self.ukupni_troskovi = 0.0
         self.broj_prodaja = 0
-        self.broj_ponuda = 0  # NOVO
+        self.broj_ponuda = 0 
         self.povijest_cijena.clear()
         self.trenutna_zaliha = self.kapacitet_proizvodnje
-        self.ponuda_u_ovom_koraku = False  # NOVO
+        self.ponuda_u_ovom_koraku = False 
 
 
 # ========== SPADE INTEGRACIJA ==========
@@ -141,23 +139,19 @@ import json
 
 
 class ProdavacAgent(Agent):
-    """SPADE agent wrapper oko standardnog prodavača"""
     
     def __init__(self, jid: str, password: str, prodavac: Prodavac):
         super().__init__(jid, password)
         self.prodavac = prodavac
         
     async def setup(self):
-        """Postavlja behaviour za ponudu"""
         print(f"ProdavacAgent {self.jid} setup započet")
         
-        # Template za OFFER_REQUEST poruke
         template_offer = Template()
         template_offer.body = "OFFER_REQUEST"
         b_offer = PonudaBehaviour()
         self.add_behaviour(b_offer, template_offer)
         
-        # Template za INFORM poruke (prodaja/neuspjeh)
         template_inform = Template()
         template_inform.set_metadata("performative", "inform")
         b_inform = InformBehaviour()
@@ -175,12 +169,9 @@ class PonudaBehaviour(CyclicBehaviour):
         
         if msg:
             prodavac = self.agent.prodavac
-            
-            # Proizvedi ako treba
             prodavac.proizvedi()
             
             if prodavac.trenutna_zaliha > 0:
-                # Dohvati tržišne informacije
                 trziste_info_str = msg.get_metadata("trziste_info")
                 trziste_info = json.loads(trziste_info_str) if trziste_info_str else {}
                 
